@@ -1,0 +1,41 @@
+:root {
+    --page-background: light-dark(#f5f7fa, #171e27);
+    --primary-background: #0b5aa5;
+    --primary-text: #ffffff;
+    --footer-background: #212529;
+}
+
+body {
+    margin: 0;
+    background-color: var(--page-background);
+}
+
+.site-nav {
+    --bs-navbar-bg: var(--primary-background);
+    --bs-navbar-color: #e4f0ff;
+    --bs-navbar-hover-color: var(--primary-text);
+}
+
+.hero-banner h1 {
+    font-size: clamp(1.625rem, 1.375rem + 1.5vw, 2.5rem);
+}
+
+.hero-banner .btn-solid {
+    --bs-theme-bg: var(--primary-background);
+    --bs-theme-contrast: var(--primary-text);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-body .btn-outline {
+    margin-top: auto;
+}
+
+.site-footer {
+    margin-top: 2rem;
+    background-color: var(--footer-background);
+}
