@@ -16,11 +16,7 @@ body {
     --bs-navbar-hover-color: #ffffff;
 }
 
-.hero-banner h1 {
-    font-size: clamp(1.625rem, 1.375rem + 1.5vw, 2.5rem);
-}
-
-.hero-banner .btn-solid {
+.hero-banner.btn-solid {
     --bs-theme-bg: var(--primary-background);
     --bs-theme-contrast: var(--primary-text);
 }
