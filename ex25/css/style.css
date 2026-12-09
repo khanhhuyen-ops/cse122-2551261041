@@ -1,6 +1,5 @@
 :root {
     --page-background: light-dark(#f5f7fa, #171e27);
-    --footer-background: #212529;
 }
 
 body {
@@ -25,6 +24,5 @@ body {
 }
 
 .site-footer {
-    margin-top: 2rem;
-    background-color: var(--footer-background);
+    --bs-bg-body: #212529;
 }
