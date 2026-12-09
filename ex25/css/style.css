@@ -1,7 +1,5 @@
 :root {
     --page-background: light-dark(#f5f7fa, #171e27);
-    --primary-background: #0b5aa5;
-    --primary-text: #ffffff;
     --footer-background: #212529;
 }
 
@@ -14,11 +12,6 @@ body {
     --bs-primary-bg: #0b5aa5;
     --bs-navbar-color: #e4f0ff;
     --bs-navbar-hover-color: #ffffff;
-}
-
-.hero-banner.btn-solid {
-    --bs-theme-bg: var(--primary-background);
-    --bs-theme-contrast: var(--primary-text);
 }
 
 .card-img-top {
