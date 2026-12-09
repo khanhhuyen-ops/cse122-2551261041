@@ -1,5 +1,5 @@
 :root {
-    --page-background: light-dark(#f5f7fa, #171e27);
+    --page-background: #f5f7fa;
 }
 
 body {
@@ -8,9 +8,9 @@ body {
 }
 
 .site-nav {
-    --bs-primary-bg: #0b5aa5;
-    --bs-navbar-color: #e4f0ff;
-    --bs-navbar-hover-color: #ffffff;
+    --bs-primary-bg: #0d6efd;
+    --bs-navbar-color: #ffffff;
+    --bs-navbar-hover-color: var(--bs-navbar-color);
 }
 
 .card-img-top {
