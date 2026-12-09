@@ -1,6 +1,6 @@
 # Bài 25 – CSE.TLU Travel
 
-Trang du lịch dùng Bootstrap 6.0.0-alpha.2 để giới thiệu Vịnh Hạ Long, Thác Bản Giốc và đỉnh Fansipan. Khối mở đầu có nền trắng theo đề bài. Nền trang và các thẻ điểm đến theo chế độ màu của thiết bị.
+Trang du lịch dùng Bootstrap 6.0.0-alpha.2 để giới thiệu Vịnh Hạ Long, Thác Bản Giốc và đỉnh Fansipan. Giao diện áp dụng cùng bảng màu của đề bài ở cả chế độ sáng và tối của hệ thống. Nền trang xám nhạt, khối mở đầu và thẻ địa danh màu trắng, navbar xanh dương và chân trang nền tối. Nút **Đặt tour ngay** dẫn xuống danh sách địa danh.
 
 ## Cấu trúc thư mục
 
@@ -41,10 +41,10 @@ Khối mở đầu dùng `fs-3xl` cho tiêu đề, `p-7` và `mb-7` cho khoảng
 
 ## Ảnh giao diện
 
-### Máy tính ở chế độ sáng
+### Máy tính khi hệ thống dùng chế độ sáng
 
-![CSE.TLU Travel trên máy tính ở chế độ sáng](assets/ex25-desktop.png)
+![Trang CSE.TLU Travel với nền và thẻ sáng trên máy tính](assets/ex25-desktop.png)
 
-### Điện thoại ở chế độ tối
+### Điện thoại khi hệ thống dùng chế độ tối
 
-![CSE.TLU Travel trên điện thoại ở chế độ tối](assets/ex25-mobile-dark.png)
+![Trang CSE.TLU Travel dùng cùng bảng màu đề bài trên điện thoại](assets/ex25-mobile-dark.png)
