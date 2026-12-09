@@ -1,0 +1,116 @@
+:root {
+    color-scheme: light dark;
+    --page-top: #7ec8e3;
+    --page-bottom: #0a5c8a;
+    --article-background: rgba(255, 255, 255, 0.95);
+    --article-text: #172f3f;
+    --accent-color: #0b3d5c;
+    --title-shadow: #aaaaaa;
+    --sapo-background: var(--accent-color);
+    --sapo-text: #ffffff;
+}
+
+/* 1. Nền toàn trang */
+body {
+    box-sizing: border-box;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 30px;
+    background: linear-gradient(180deg, var(--page-top), var(--page-bottom));
+    color: var(--article-text);
+    font-family: "Times New Roman", serif;
+}
+
+/* 2. Khung bài viết */
+.bai-viet {
+    max-width: 820px;
+    box-sizing: border-box;
+    display: flow-root;
+    margin: 0 auto;
+    padding: 28px;
+    background: var(--article-background);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* 3. Tiêu đề bài viết */
+h1 {
+    color: var(--accent-color);
+    text-align: center;
+    text-shadow: 2px 2px 4px var(--title-shadow);
+}
+
+/* 4. Đoạn dẫn nhập Sapo */
+.sapo {
+    background: var(--sapo-background);
+    color: var(--sapo-text);
+    font-style: italic;
+    padding: 14px 18px;
+    border-radius: 6px;
+    text-align: justify;
+}
+
+/* 5. Hai đoạn thân bài */
+.than-bai {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* 6. Chữ cái đầu mỗi đoạn thân bài */
+.than-bai::first-letter {
+    float: left;
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--accent-color);
+    line-height: 0.85;
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+/* 7. Ảnh Vịnh Hạ Long nổi bên phải */
+.anh-ha-long {
+    float: right;
+    width: 260px;
+    max-width: 45%;
+    height: auto;
+    margin: 0 0 12px 15px;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .bai-viet {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .sapo, .than-bai {
+        text-align: start;
+    }
+
+    .anh-ha-long {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-top: #173d51;
+        --page-bottom: #0c1b26;
+        --article-background: #192a37;
+        --article-text: #e7f1f7;
+        --accent-color: #9edaf5;
+        --title-shadow: #0a1820;
+        --sapo-background: #284e65;
+    }
+}
