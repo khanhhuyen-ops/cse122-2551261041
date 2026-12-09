@@ -1,0 +1,94 @@
+:root {
+    color-scheme: light dark;
+    --page-background: #f2f2f2;
+    --banner-start: #826513;
+    --banner-end: #694e0e;
+    --banner-text: #ffffff;
+    --photo-border: #f6e3a6;
+}
+
+/* Thiết lập chung */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Times New Roman", serif;
+    background-color: var(--page-background);
+}
+
+/* Khung quảng cáo */
+.banner {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 28px 36px;
+    background: linear-gradient(160deg, var(--banner-start), var(--banner-end));
+    color: var(--banner-text);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    display: flow-root;
+}
+
+/* Tiêu đề trích dẫn */
+h1 {
+    margin: 0 0 20px;
+    font-size: 26px;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Các đoạn văn */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+    margin: 0 0 16px;
+}
+
+/* Ảnh Vạn Lý Trường Thành */
+.anh-noi {
+    width: 260px;
+    height: auto;
+    float: right;
+    margin: 0 0 14px 18px;
+    border: 3px solid var(--photo-border);
+    border-radius: 4px;
+}
+
+/* Thích ứng màn hình nhỏ */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .banner {
+        padding: 20px 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    p {
+        text-align: start;
+    }
+
+    .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        margin: 0 auto 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #181715;
+        --banner-start: #52401c;
+        --banner-end: #33270f;
+        --banner-text: #fff3d5;
+        --photo-border: #ad8d50;
+    }
+}
