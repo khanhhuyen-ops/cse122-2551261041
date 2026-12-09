@@ -5,24 +5,22 @@ Trang web tĩnh bằng HTML và CSS trình bày ba khổ thơ *Bốn Mùa*. Khun
 ## Cấu trúc thư mục
 
 ```text
-.
-├── .gitignore
+ex01/
 ├── README.md
+├── index.html
 ├── assets/
 │   ├── ex01-desktop.png
 │   └── ex01-mobile-dark.png
-└── ex01/
-    ├── index.html
-    └── css/
-        └── style.css
+└── css/
+    └── style.css
 ```
 
 ## Cách chạy
 
-Mở tệp [ex01/index.html](ex01/index.html) bằng trình duyệt. Ví dụ trên Windows, chạy lệnh này trong PowerShell từ thư mục gốc của kho mã.
+Mở tệp [index.html](index.html) bằng trình duyệt. Ví dụ trên Windows, chạy lệnh này trong PowerShell từ thư mục `ex01`.
 
 ```powershell
-Start-Process .\ex01\index.html
+Start-Process .\index.html
 ```
 
 Để thử bố cục trên điện thoại, mở công cụ phát triển của trình duyệt bằng phím `F12`, bật chế độ mô phỏng thiết bị và đặt chiều rộng 375 px.
