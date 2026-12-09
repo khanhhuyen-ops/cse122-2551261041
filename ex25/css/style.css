@@ -11,9 +11,9 @@ body {
 }
 
 .site-nav {
-    --bs-navbar-bg: var(--primary-background);
+    --bs-primary-bg: #0b5aa5;
     --bs-navbar-color: #e4f0ff;
-    --bs-navbar-hover-color: var(--primary-text);
+    --bs-navbar-hover-color: #ffffff;
 }
 
 .hero-banner h1 {
