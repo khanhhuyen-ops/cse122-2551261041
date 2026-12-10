@@ -1,0 +1,56 @@
+body {
+    background-color: #e8edf2;
+    color-scheme: light;
+}
+
+.registration-page {
+    padding-block: clamp(2rem, 7.5vw, 3rem);
+}
+
+.registration-card {
+    --bs-success-bg: #108552;
+    --bs-success-fg: #146c43;
+    --bs-control-checked-bg: #0d6efd;
+    --bs-label-font-weight: 400;
+    --bs-card-border-color: #dce4eb;
+    --bs-card-border-radius: .375rem;
+    --bs-card-cap-padding-y: clamp(.625rem, 2.5vw, 1rem);
+    --bs-card-spacer-x: clamp(.875rem, 3.75vw, 1.5rem);
+    --bs-card-spacer-y: var(--bs-card-spacer-x);
+    max-width: 720px;
+    font-size: clamp(.875rem, 2.5vw, 1rem);
+}
+
+.registration-card .card-header {
+    font-size: clamp(1.125rem, 3.75vw, 1.4375rem);
+    line-height: 1.25;
+    text-wrap: balance;
+}
+
+.registration-card .form-control {
+    --bs-control-border-color: #dce4eb;
+    --bs-control-border-radius: .375rem;
+    --bs-control-box-shadow: none;
+    --bs-control-placeholder-color: #495057;
+    font-size: inherit;
+}
+
+.registration-card button {
+    --bs-btn-border-radius: .375rem;
+    font-size: inherit;
+}
+
+.registration-card button[type="reset"] {
+    --bs-btn-color: #55616b;
+    --bs-btn-border-color: #adb5bd;
+}
+
+.registration-card button[type="submit"] {
+    min-width: 6.75rem;
+}
+
+@media (width < 360px) {
+    #registration-form > .col-6 {
+        width: 100%;
+    }
+}
