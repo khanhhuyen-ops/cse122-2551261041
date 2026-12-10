@@ -1,0 +1,138 @@
+:root {
+    --accent-color: #0f766e;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 26px 12px;
+    background-color: #eef2f8;
+    color: #334155;
+    font: 14px/1.35 Arial, sans-serif;
+}
+
+.the-form {
+    max-width: 660px;
+    margin-inline: auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+}
+
+.the-form > header {
+    padding: 20px 26px;
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+.the-form h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+.the-form header p {
+    margin: 0;
+}
+
+.bieu-mau {
+    display: grid;
+    gap: 16px;
+    padding: 22px 26px 24px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.truong-form {
+    min-width: 0;
+}
+
+.truong-form label {
+    display: block;
+    margin-block-end: 4px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.truong-form input,
+.truong-form select,
+.truong-form textarea {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #dbe5f1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #1e293b;
+    font: inherit;
+}
+
+.truong-form textarea {
+    line-height: 1.25;
+    resize: vertical;
+}
+
+.chap-thuan {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.chap-thuan input {
+    flex-shrink: 0;
+    margin: 0;
+    accent-color: #0d6efd;
+}
+
+.chap-thuan label {
+    line-height: 1.25;
+}
+
+.cac-nut {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cac-nut button {
+    padding: 10px 22px;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+.nut-nhap-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.the-form :is(input, select, textarea, button):focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .the-form > header,
+    .bieu-mau {
+        padding-inline: 18px;
+    }
+
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+    }
+}
