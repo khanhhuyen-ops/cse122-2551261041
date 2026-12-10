@@ -1,5 +1,14 @@
 :root {
+    color-scheme: light dark;
+    --page-background: #eef2f8;
+    --page-text: #334155;
+    --surface-background: #ffffff;
     --accent-color: #0f766e;
+    --control-background: var(--surface-background);
+    --control-border: #dbe5f1;
+    --control-text: #1e293b;
+    --reset-background: #e2e8f0;
+    --focus-color: var(--accent-color);
 }
 
 * {
@@ -9,8 +18,8 @@
 body {
     margin: 0;
     padding: 26px 12px;
-    background-color: #eef2f8;
-    color: #334155;
+    background-color: var(--page-background);
+    color: var(--page-text);
     font: 14px/1.35 Arial, sans-serif;
 }
 
@@ -19,7 +28,7 @@ body {
     margin-inline: auto;
     overflow: hidden;
     border-radius: 12px;
-    background-color: #ffffff;
+    background-color: var(--surface-background);
     box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
 }
 
@@ -68,10 +77,10 @@ body {
     display: block;
     width: 100%;
     padding: 8px 12px;
-    border: 1px solid #dbe5f1;
+    border: 1px solid var(--control-border);
     border-radius: 6px;
-    background-color: #ffffff;
-    color: #1e293b;
+    background-color: var(--control-background);
+    color: var(--control-text);
     font: inherit;
 }
 
@@ -117,12 +126,12 @@ body {
 }
 
 .nut-nhap-lai {
-    background-color: #e2e8f0;
-    color: #334155;
+    background-color: var(--reset-background);
+    color: var(--page-text);
 }
 
 .the-form :is(input, select, textarea, button):focus-visible {
-    outline: 2px solid var(--accent-color);
+    outline: 2px solid var(--focus-color);
     outline-offset: 2px;
 }
 
@@ -134,5 +143,19 @@ body {
 
     .dong-2-cot {
         grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #111a26;
+        --page-text: #e3edf8;
+        --surface-background: #1b2838;
+        --accent-color: #11675f;
+        --control-background: #152131;
+        --control-border: #647b92;
+        --control-text: #edf5fc;
+        --reset-background: #334861;
+        --focus-color: #67d9cb;
     }
 }
