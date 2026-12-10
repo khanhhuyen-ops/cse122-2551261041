@@ -1,12 +1,22 @@
 :root {
+    color-scheme: light dark;
+    --page-background: #edf2f8;
+    --page-text: #222222;
+    --surface-background: #ffffff;
     --accent-color: #1565c0;
+    --profile-background: linear-gradient(180deg, var(--accent-color), #0d3f7a);
+    --avatar-background: #ffffff;
+    --avatar-text: var(--accent-color);
+    --divider-color: #e3ebf5;
+    --chip-background: #e3effd;
+    --chip-text: #0d3f7a;
 }
 
 body {
     margin: 0;
     padding: 32px 16px;
-    background-color: #edf2f8;
-    color: #222222;
+    background-color: var(--page-background);
+    color: var(--page-text);
     font: 14px/1.6 Arial, sans-serif;
 }
 
@@ -17,13 +27,13 @@ body {
     margin-inline: auto;
     overflow: hidden;
     border-radius: 12px;
-    background-color: #ffffff;
+    background-color: var(--surface-background);
     box-shadow: 0 12px 28px rgba(20, 40, 65, 0.14);
 }
 
 .cot-trai {
     padding: 28px 22px;
-    background: linear-gradient(180deg, var(--accent-color), #0d3f7a);
+    background: var(--profile-background);
     color: #ffffff;
     text-align: center;
 }
@@ -36,8 +46,8 @@ body {
     justify-content: center;
     margin: 0 auto 12px;
     border-radius: 50%;
-    background-color: #ffffff;
-    color: var(--accent-color);
+    background-color: var(--avatar-background);
+    color: var(--avatar-text);
     font-size: 38px;
     font-weight: 700;
     line-height: 1;
@@ -114,7 +124,7 @@ body {
 .cot-phai h3 {
     margin: 0 0 8px;
     padding-block-end: 3px;
-    border-bottom: 2px solid #e3ebf5;
+    border-bottom: 2px solid var(--divider-color);
     color: var(--accent-color);
     font-size: 16px;
     line-height: 1.4;
@@ -136,8 +146,8 @@ body {
 .ky-nang li {
     padding: 3px 14px;
     border-radius: 999px;
-    background-color: #e3effd;
-    color: #0d3f7a;
+    background-color: var(--chip-background);
+    color: var(--chip-text);
     font-size: 13px;
 }
 
@@ -157,5 +167,20 @@ body {
     .lien-he {
         max-width: 236px;
         margin-inline: auto;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #111a26;
+        --page-text: #edf5fc;
+        --surface-background: #1b2838;
+        --accent-color: #a4d0ff;
+        --profile-background: linear-gradient(180deg, #184979, #102b4b);
+        --avatar-background: #e0efff;
+        --avatar-text: #154b80;
+        --divider-color: #45607a;
+        --chip-background: #263f58;
+        --chip-text: #daeaff;
     }
 }
