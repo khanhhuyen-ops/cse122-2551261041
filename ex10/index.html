@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 10 – Biểu mẫu liên hệ khách hàng</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <article class="the-form" aria-labelledby="tieu-de">
+            <header>
+                <h1 id="tieu-de">Liên hệ với chúng tôi</h1>
+                <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+            </header>
+
+            <form class="bieu-mau" action="index.html">
+                <div class="dong-2-cot">
+                    <div class="truong-form">
+                        <label for="ho-ten">Họ và tên</label>
+                        <input id="ho-ten" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="truong-form">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" autocomplete="email" required>
+                    </div>
+                </div>
+
+                <div class="dong-2-cot">
+                    <div class="truong-form">
+                        <label for="so-dien-thoai">Số điện thoại</label>
+                        <input id="so-dien-thoai" type="tel" autocomplete="tel">
+                    </div>
+                    <div class="truong-form">
+                        <label for="chu-de">Chủ đề</label>
+                        <select id="chu-de">
+                            <option value="khoa-hoc">Hỏi về khoá học</option>
+                            <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
+                            <option value="khac">Khác</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="truong-form">
+                    <label for="noi-dung">Nội dung</label>
+                    <textarea id="noi-dung" rows="4" required></textarea>
+                </div>
+
+                <div class="chap-thuan">
+                    <input id="dong-y" type="checkbox">
+                    <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
+                </div>
+
+                <div class="cac-nut">
+                    <button class="nut-gui" type="submit">Gửi liên hệ</button>
+                    <button class="nut-nhap-lai" type="reset">Nhập lại</button>
+                </div>
+            </form>
+        </article>
+    </main>
+</body>
+</html>
