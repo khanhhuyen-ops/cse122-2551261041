@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bài 26</title>
+    <title>Bài 26 - Đăng ký tham gia CLB Lập trình Web</title>
     <link
         rel="stylesheet"
         href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
@@ -13,12 +13,133 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <script
-        type="module"
-        src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
-        crossorigin="anonymous"
-    ></script>
+    <main class="container-fluid registration-page">
+        <section class="card registration-card mx-auto shadow-sm" aria-labelledby="registration-title">
+            <h1 class="card-header theme-success fw-semibold text-center" id="registration-title">
+                Đăng ký tham gia CLB Lập trình Web
+            </h1>
+
+            <div class="card-body">
+                <form class="row g-3 sm:g-5" id="registration-form" data-bs-validate novalidate>
+                    <div class="col-6">
+                        <label class="form-label" for="full-name">Họ và tên</label>
+                        <input
+                            class="form-control"
+                            type="text"
+                            id="full-name"
+                            name="fullName"
+                            placeholder="Nguyễn Văn A"
+                            autocomplete="name"
+                            aria-describedby="full-name-feedback"
+                            required
+                        >
+                        <div class="invalid-feedback" id="full-name-feedback">Vui lòng nhập họ và tên.</div>
+                    </div>
+
+                    <div class="col-6">
+                        <label class="form-label" for="student-id">Mã sinh viên</label>
+                        <input
+                            class="form-control"
+                            type="text"
+                            id="student-id"
+                            name="studentId"
+                            placeholder="22xxxxxx"
+                            aria-describedby="student-id-feedback"
+                            required
+                        >
+                        <div class="invalid-feedback" id="student-id-feedback">Vui lòng nhập mã sinh viên.</div>
+                    </div>
+
+                    <div class="col-6">
+                        <label class="form-label" for="email">Email</label>
+                        <input
+                            class="form-control"
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="sv@tlu.edu.vn"
+                            autocomplete="email"
+                            aria-describedby="email-feedback"
+                            required
+                        >
+                        <div class="invalid-feedback" id="email-feedback">Vui lòng nhập email hợp lệ.</div>
+                    </div>
+
+                    <div class="col-6">
+                        <label class="form-label" for="phone">Số điện thoại</label>
+                        <input
+                            class="form-control"
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="09xxxxxxxx"
+                            autocomplete="tel"
+                            aria-describedby="phone-feedback"
+                            required
+                        >
+                        <div class="invalid-feedback" id="phone-feedback">Vui lòng nhập số điện thoại.</div>
+                    </div>
+
+                    <fieldset class="col-12">
+                        <legend class="form-label">Trình độ</legend>
+
+                        <div class="d-flex flex-wrap gap-5">
+                            <div class="form-field">
+                                <input class="radio radio-sm" type="radio" id="level-basic" name="level" value="basic" checked>
+                                <label for="level-basic">Cơ bản</label>
+                            </div>
+                            <div class="form-field">
+                                <input class="radio radio-sm" type="radio" id="level-intermediate" name="level" value="intermediate">
+                                <label for="level-intermediate">Khá</label>
+                            </div>
+                            <div class="form-field">
+                                <input class="radio radio-sm" type="radio" id="level-advanced" name="level" value="advanced">
+                                <label for="level-advanced">Tốt</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="col-12">
+                        <label class="form-label" for="class-name">Chọn lớp</label>
+                        <select class="form-control" id="class-name" name="className" aria-describedby="class-feedback" required>
+                            <option value="67CNTT1" selected>67CNTT1</option>
+                            <option value="64KTPM1">64KTPM1</option>
+                            <option value="64KTPM2">64KTPM2</option>
+                            <option value="64CNTT1">64CNTT1</option>
+                            <option value="64HTTT1">64HTTT1</option>
+                        </select>
+                        <div class="invalid-feedback" id="class-feedback">Vui lòng chọn lớp.</div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="form-field">
+                            <input
+                                class="check check-sm"
+                                type="checkbox"
+                                id="commitment"
+                                name="commitment"
+                                aria-describedby="commitment-feedback"
+                                checked
+                                required
+                            >
+                            <div class="form-field-content">
+                                <label for="commitment">Tôi cam kết tự làm bài và quay video OBS</label>
+                                <div class="invalid-feedback" id="commitment-feedback">Vui lòng xác nhận cam kết.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 text-end d-flex flex-wrap justify-content-end gap-3">
+                        <button class="btn-outline theme-secondary" type="reset">Nhập lại</button>
+                        <button class="btn-solid theme-success" type="submit">Đăng ký</button>
+                    </div>
+                </form>
+
+                <div class="alert theme-success mt-5 mb-0" id="registration-success" role="status" tabindex="-1" hidden></div>
+            </div>
+        </section>
+    </main>
+
     <script src="js/script.js"></script>
 </body>
 </html>
