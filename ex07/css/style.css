@@ -1,22 +1,32 @@
+:root {
+    color-scheme: light dark;
+    --page-background: #e9eef2;
+    --page-text: #222222;
+    --card-background: #ffffff;
+    --accent-color: #c8102e;
+    --header-background: var(--accent-color);
+    --subtitle-background: #fbe3eb;
+    --divider-color: #e0e5eb;
+}
+
 body {
     margin: 0;
     padding: 32px 16px;
-    background-color: #e9eef2;
-    color: #222222;
+    background-color: var(--page-background);
+    color: var(--page-text);
     font: 15px/1.5 Arial, sans-serif;
 }
 
 .khung-km {
-    --accent-color: #c8102e;
     max-width: 860px;
     margin-inline: auto;
-    background-color: #ffffff;
+    background-color: var(--card-background);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
 
 .khung-km > header {
     padding: 14px;
-    background-color: var(--accent-color);
+    background-color: var(--header-background);
     color: #ffffff;
     text-align: center;
 }
@@ -29,7 +39,7 @@ body {
 
 .dai-phu {
     padding: 7px;
-    background-color: #fbe3eb;
+    background-color: var(--subtitle-background);
     color: var(--accent-color);
     font-weight: 700;
     text-align: center;
@@ -47,7 +57,7 @@ body {
 }
 
 .duong-ke {
-    background-color: #e0e5eb;
+    background-color: var(--divider-color);
 }
 
 .anh-san-pham {
@@ -96,5 +106,17 @@ body {
 
     .duong-ke {
         height: 1px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #111820;
+        --page-text: #f1f2f3;
+        --card-background: #1d2732;
+        --accent-color: #ff9aab;
+        --header-background: #a8102e;
+        --subtitle-background: #44252f;
+        --divider-color: #475664;
     }
 }
