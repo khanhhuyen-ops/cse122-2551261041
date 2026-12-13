@@ -26,6 +26,24 @@ body {
     padding: 12px;
 }
 
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 12px;
+    z-index: 100;
+    padding: 8px 14px;
+    background-color: var(--section-background);
+    color: var(--section-text);
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.skip-link:focus {
+    left: 12px;
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
 .container {
     max-width: 1050px;
     margin: 0 auto;
@@ -94,6 +112,11 @@ section h2 {
     padding: 8px 12px;
     border-radius: 3px;
     margin: 0 0 12px;
+}
+
+section:target h2 {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
 }
 
 article {
