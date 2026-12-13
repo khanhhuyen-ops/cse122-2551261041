@@ -47,7 +47,7 @@ p {
 }
 
 /* Ảnh Vạn Lý Trường Thành */
-.anh-noi {
+.floating-photo {
     width: 260px;
     height: auto;
     float: right;
@@ -74,7 +74,7 @@ p {
         text-align: start;
     }
 
-    .anh-noi {
+    .floating-photo {
         float: none;
         display: block;
         width: 100%;
