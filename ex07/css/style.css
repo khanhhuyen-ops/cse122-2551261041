@@ -3,9 +3,9 @@
     --page-background: #e9eef2;
     --page-text: #222222;
     --card-background: #ffffff;
-    --accent-color: #c8102e;
+    --accent-color: #C8102E;
     --header-background: var(--accent-color);
-    --subtitle-background: #fbe3eb;
+    --subtitle-background: #FBE3E8;
     --divider-color: #e0e5eb;
 }
 
@@ -50,10 +50,7 @@ body {
 .promo-body {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
-    grid-template-rows: minmax(290px, auto) auto;
-    grid-template-areas:
-        ". duong-ke san-pham"
-        "nhan-giai . .";
+    grid-template-areas: "products divider claim";
     gap: 22px;
     padding: 22px 22px 34px;
 }
@@ -63,15 +60,15 @@ body {
 }
 
 .promo-products {
-    grid-area: san-pham;
+    grid-area: products;
 }
 
 .promo-claim {
-    grid-area: nhan-giai;
+    grid-area: claim;
 }
 
 .promo-divider {
-    grid-area: duong-ke;
+    grid-area: divider;
     background-color: var(--divider-color);
 }
 
@@ -117,9 +114,9 @@ body {
         grid-template-columns: 1fr;
         grid-template-rows: auto 1px auto;
         grid-template-areas:
-            "san-pham"
-            "duong-ke"
-            "nhan-giai";
+            "products"
+            "divider"
+            "claim";
         gap: 16px;
         padding: 16px;
     }
@@ -128,11 +125,11 @@ body {
 @media (prefers-color-scheme: dark) {
     :root {
         --page-background: #111820;
-        --page-text: #f1f2f3;
-        --card-background: #1d2732;
-        --accent-color: #ff9aab;
-        --header-background: #a8102e;
-        --subtitle-background: #44252f;
-        --divider-color: #475664;
+        --page-text: #222222;
+        --card-background: #ffffff;
+        --accent-color: #C8102E;
+        --header-background: #C8102E;
+        --subtitle-background: #FBE3E8;
+        --divider-color: #e0e5eb;
     }
 }
