@@ -14,7 +14,7 @@
                 <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
             </header>
 
-            <form class="contact-form" action="index.html">
+            <form class="contact-form" id="contact-form" action="index.html">
                 <div class="form-row">
                     <div class="form-field">
                         <label for="ho-ten">Họ và tên</label>
@@ -55,8 +55,11 @@
                     <button class="btn-submit" type="submit">Gửi liên hệ</button>
                     <button class="btn-reset" type="reset">Nhập lại</button>
                 </div>
+
+                <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
             </form>
         </article>
     </main>
+    <script src="js/script.js"></script>
 </body>
 </html>
