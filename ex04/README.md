@@ -36,3 +36,11 @@ Start-Process .\index.html
 ### Điện thoại ở chế độ tối
 
 ![Thành phố Đà Nẵng trên điện thoại ở chế độ tối](assets/ex04-mobile-dark.png)
+
+## Tác giả & Liên hệ
+
+- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Mã sinh viên:** `2551261041`
+- **Học phần:** CSE122 – Công nghệ Web
+- **Email:** vukhanhhuyen849@gmail.com
+- **GitHub:** https://github.com/khanhhuyen-ops/cse122-2551261041
