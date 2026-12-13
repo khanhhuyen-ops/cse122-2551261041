@@ -1,49 +1,48 @@
+:root {
+    --page-bg: #f0f4f8;
+    --card-bg: #ffffff;
+    --card-border: #dce4eb;
+    --text-color: #212529;
+    --input-bg: #ffffff;
+    --input-border: #ced4da;
+    --placeholder-color: #6c757d;
+}
+
 body {
-    background-color: light-dark(#e8edf2, #111820);
+    margin: 0;
+    background-color: var(--page-bg);
+    color: var(--text-color);
 }
 
 .registration-page {
-    padding-block: clamp(2rem, 7.5vw, 3rem);
+    padding-block: 2.5rem;
 }
 
 .registration-card {
-    --bs-success-bg: light-dark(#108552, #116448);
-    --bs-success-fg: light-dark(#146c43, #a3cfbb);
-    --bs-control-checked-bg: #0d6efd;
-    --bs-label-font-weight: 400;
-    --bs-card-bg: light-dark(var(--bs-bg-body), #1d2732);
-    --bs-card-border-color: light-dark(#dce4eb, #364452);
-    --bs-card-border-radius: .375rem;
-    --bs-card-cap-padding-y: clamp(.625rem, 2.5vw, 1rem);
-    --bs-card-spacer-x: clamp(.875rem, 3.75vw, 1.5rem);
-    --bs-card-spacer-y: var(--bs-card-spacer-x);
     max-width: 720px;
-    font-size: clamp(.875rem, 2.5vw, 1rem);
+    background-color: var(--card-bg);
+    border-color: var(--card-border);
 }
 
 .registration-card .card-header {
-    font-size: clamp(1.125rem, 3.75vw, 1.4375rem);
-    line-height: 1.25;
-    text-wrap: balance;
+    font-size: 1.375rem;
+    line-height: 1.3;
+    padding-block: 1rem;
 }
 
-.registration-card .form-control {
-    --bs-control-bg: light-dark(var(--bs-btn-input-bg), #141d27);
-    --bs-control-border-color: light-dark(#dce4eb, #596a7c);
-    --bs-control-border-radius: .375rem;
-    --bs-control-box-shadow: none;
-    --bs-control-placeholder-color: light-dark(#495057, #a9b7c5);
-    font-size: inherit;
+.registration-card .card-body {
+    padding: 1.5rem;
 }
 
-.registration-card button {
-    --bs-btn-border-radius: .375rem;
-    font-size: inherit;
+.registration-card .form-control,
+.registration-card .form-select {
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-color);
 }
 
-.registration-card button[type="reset"] {
-    --bs-btn-color: light-dark(#55616b, #c7d3df);
-    --bs-btn-border-color: light-dark(#adb5bd, #617388);
+.registration-card .form-control::placeholder {
+    color: var(--placeholder-color);
 }
 
 .registration-card button[type="submit"] {
@@ -51,17 +50,42 @@ body {
 }
 
 @media (prefers-color-scheme: dark) {
-    .registration-card {
-        --bs-border-color: #647688;
+    :root {
+        --page-bg: #111820;
+        --card-bg: #1d2732;
+        --card-border: #364452;
+        --text-color: #e9eef4;
+        --input-bg: #141d27;
+        --input-border: #596a7c;
+        --placeholder-color: #a9b7c5;
     }
 
-    .registration-card select.form-control {
-        --bs-control-select-bg: var(--bs-control-select-bg-dark);
+    .registration-card .form-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23e9eef4' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+    }
+
+    .registration-card .btn-outline-secondary {
+        color: #c7d3df;
+        border-color: #617388;
+    }
+
+    .registration-card .btn-outline-secondary:hover {
+        background-color: #364452;
+        color: #ffffff;
     }
 }
 
-@media (width < 360px) {
-    #registration-form > .col-6 {
-        width: 100%;
+@media (max-width: 575.98px) {
+    .registration-page {
+        padding-block: 1.5rem;
+    }
+
+    .registration-card .card-header {
+        font-size: 1.15rem;
+        padding-block: 0.75rem;
+    }
+
+    .registration-card .card-body {
+        padding: 1rem;
     }
 }
