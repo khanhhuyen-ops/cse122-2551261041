@@ -18,22 +18,22 @@
                 <div class="dong-2-cot">
                     <div class="truong-form">
                         <label for="ho-ten">Họ và tên</label>
-                        <input id="ho-ten" type="text" autocomplete="name" required>
+                        <input id="ho-ten" name="fullname" type="text" autocomplete="name" required>
                     </div>
                     <div class="truong-form">
                         <label for="email">Email</label>
-                        <input id="email" type="email" autocomplete="email" required>
+                        <input id="email" name="email" type="email" autocomplete="email" required>
                     </div>
                 </div>
 
                 <div class="dong-2-cot">
                     <div class="truong-form">
                         <label for="so-dien-thoai">Số điện thoại</label>
-                        <input id="so-dien-thoai" type="tel" autocomplete="tel">
+                        <input id="so-dien-thoai" name="phone" type="tel" autocomplete="tel">
                     </div>
                     <div class="truong-form">
                         <label for="chu-de">Chủ đề</label>
-                        <select id="chu-de">
+                        <select id="chu-de" name="subject">
                             <option value="khoa-hoc">Hỏi về khoá học</option>
                             <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
                             <option value="khac">Khác</option>
@@ -43,11 +43,11 @@
 
                 <div class="truong-form">
                     <label for="noi-dung">Nội dung</label>
-                    <textarea id="noi-dung" rows="4" required></textarea>
+                    <textarea id="noi-dung" name="message" rows="4" required></textarea>
                 </div>
 
                 <div class="chap-thuan">
-                    <input id="dong-y" type="checkbox">
+                    <input id="dong-y" name="subscribe" value="yes" type="checkbox">
                     <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
                 </div>
 
