@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex03-vinh-ha-long",
+  "version": "1.0.0",
+  "description": "Bài 03 - Trang giới thiệu Vịnh Hạ Long (HTML5 & CSS3)",
+  "private": true,
+  "scripts": {
+    "serve": "npx serve ."
+  },
+  "author": "Vũ Khánh Huyền <vukhanhhuyen849@gmail.com>"
+}
