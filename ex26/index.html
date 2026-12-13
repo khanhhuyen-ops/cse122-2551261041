@@ -6,22 +6,20 @@
     <title>Bài 26 - Đăng ký tham gia CLB Lập trình Web</title>
     <link
         rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
-        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
-        crossorigin="anonymous"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
     >
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="container-fluid registration-page">
+    <main class="container registration-page">
         <section class="card registration-card mx-auto shadow-sm" aria-labelledby="registration-title">
-            <h1 class="card-header theme-success fw-semibold text-center" id="registration-title">
+            <h1 class="card-header bg-success text-white fw-semibold text-center mb-0" id="registration-title">
                 Đăng ký tham gia CLB Lập trình Web
             </h1>
 
             <div class="card-body">
-                <form class="row g-3 sm:g-5" id="registration-form" data-bs-validate novalidate>
-                    <div class="col-6">
+                <form class="row g-3 needs-validation" id="registration-form" novalidate>
+                    <div class="col-md-6">
                         <label class="form-label" for="full-name">Họ và tên</label>
                         <input
                             class="form-control"
@@ -36,7 +34,7 @@
                         <div class="invalid-feedback" id="full-name-feedback">Vui lòng nhập họ và tên.</div>
                     </div>
 
-                    <div class="col-6">
+                    <div class="col-md-6">
                         <label class="form-label" for="student-id">Mã sinh viên</label>
                         <input
                             class="form-control"
@@ -50,7 +48,7 @@
                         <div class="invalid-feedback" id="student-id-feedback">Vui lòng nhập mã sinh viên.</div>
                     </div>
 
-                    <div class="col-6">
+                    <div class="col-md-6">
                         <label class="form-label" for="email">Email</label>
                         <input
                             class="form-control"
@@ -65,7 +63,7 @@
                         <div class="invalid-feedback" id="email-feedback">Vui lòng nhập email hợp lệ.</div>
                     </div>
 
-                    <div class="col-6">
+                    <div class="col-md-6">
                         <label class="form-label" for="phone">Số điện thoại</label>
                         <input
                             class="form-control"
@@ -81,27 +79,27 @@
                     </div>
 
                     <fieldset class="col-12">
-                        <legend class="form-label">Trình độ</legend>
+                        <legend class="form-label fs-6">Trình độ</legend>
 
-                        <div class="d-flex flex-wrap gap-5">
-                            <div class="form-field">
-                                <input class="radio radio-sm" type="radio" id="level-basic" name="level" value="basic" checked>
-                                <label for="level-basic">Cơ bản</label>
+                        <div class="d-flex flex-wrap gap-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="level-basic" name="level" value="basic" checked>
+                                <label class="form-check-label" for="level-basic">Cơ bản</label>
                             </div>
-                            <div class="form-field">
-                                <input class="radio radio-sm" type="radio" id="level-intermediate" name="level" value="intermediate">
-                                <label for="level-intermediate">Khá</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="level-intermediate" name="level" value="intermediate">
+                                <label class="form-check-label" for="level-intermediate">Khá</label>
                             </div>
-                            <div class="form-field">
-                                <input class="radio radio-sm" type="radio" id="level-advanced" name="level" value="advanced">
-                                <label for="level-advanced">Tốt</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="level-advanced" name="level" value="advanced">
+                                <label class="form-check-label" for="level-advanced">Tốt</label>
                             </div>
                         </div>
                     </fieldset>
 
                     <div class="col-12">
                         <label class="form-label" for="class-name">Chọn lớp</label>
-                        <select class="form-control" id="class-name" name="className" aria-describedby="class-feedback" required>
+                        <select class="form-select" id="class-name" name="className" aria-describedby="class-feedback" required>
                             <option value="67CNTT1" selected>67CNTT1</option>
                             <option value="64KTPM1">64KTPM1</option>
                             <option value="64KTPM2">64KTPM2</option>
@@ -112,9 +110,9 @@
                     </div>
 
                     <div class="col-12">
-                        <div class="form-field">
+                        <div class="form-check">
                             <input
-                                class="check check-sm"
+                                class="form-check-input"
                                 type="checkbox"
                                 id="commitment"
                                 name="commitment"
@@ -122,24 +120,23 @@
                                 checked
                                 required
                             >
-                            <div class="form-field-content">
-                                <label for="commitment">Tôi cam kết tự làm bài và quay video OBS</label>
-                                <div class="invalid-feedback" id="commitment-feedback">Vui lòng xác nhận cam kết.</div>
-                            </div>
+                            <label class="form-check-label" for="commitment">Tôi cam kết tự làm bài và quay video OBS</label>
+                            <div class="invalid-feedback" id="commitment-feedback">Vui lòng xác nhận cam kết.</div>
                         </div>
                     </div>
 
-                    <div class="col-12 text-end d-flex flex-wrap justify-content-end gap-3">
-                        <button class="btn-outline theme-secondary" type="reset">Nhập lại</button>
-                        <button class="btn-solid theme-success" type="submit">Đăng ký</button>
+                    <div class="col-12 d-flex flex-wrap justify-content-end gap-2">
+                        <button class="btn btn-outline-secondary" type="reset">Nhập lại</button>
+                        <button class="btn btn-success" type="submit">Đăng ký</button>
                     </div>
                 </form>
 
-                <div class="alert theme-success mt-5 mb-0" id="registration-success" role="status" tabindex="-1" hidden></div>
+                <div class="alert alert-success mt-3 mb-0" id="registration-success" role="status" tabindex="-1" hidden></div>
             </div>
         </section>
     </main>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
