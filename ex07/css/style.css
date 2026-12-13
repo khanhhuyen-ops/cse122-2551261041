@@ -17,27 +17,27 @@ body {
     font: 15px/1.5 Arial, sans-serif;
 }
 
-.khung-km {
+.promo-card {
     max-width: 860px;
     margin-inline: auto;
     background-color: var(--card-background);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
 
-.khung-km > header {
+.promo-card > header {
     padding: 14px;
     background-color: var(--header-background);
     color: #ffffff;
     text-align: center;
 }
 
-.khung-km h1 {
+.promo-card h1 {
     margin: 0;
     font-size: 22px;
     line-height: 1.2;
 }
 
-.dai-phu {
+.promo-banner {
     padding: 7px;
     background-color: var(--subtitle-background);
     color: var(--accent-color);
@@ -47,7 +47,7 @@ body {
     text-align: center;
 }
 
-.noi-dung {
+.promo-body {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
     grid-template-rows: minmax(290px, auto) auto;
@@ -58,24 +58,24 @@ body {
     padding: 22px 22px 34px;
 }
 
-.noi-dung > section {
+.promo-body > section {
     min-width: 0;
 }
 
-.cot-san-pham {
+.promo-products {
     grid-area: san-pham;
 }
 
-.cot-nhan-giai {
+.promo-claim {
     grid-area: nhan-giai;
 }
 
-.duong-ke {
+.promo-divider {
     grid-area: duong-ke;
     background-color: var(--divider-color);
 }
 
-.anh-san-pham {
+.product-image {
     float: right;
     width: min(48%, 180px);
     height: auto;
@@ -83,13 +83,13 @@ body {
     margin-block-end: 16px;
 }
 
-.noi-dung h2 {
+.promo-body h2 {
     margin: 0 0 4px;
     color: var(--accent-color);
     font-size: 16px;
 }
 
-.noi-dung h2::before {
+.promo-body h2::before {
     content: "";
     display: inline-block;
     width: 5px;
@@ -99,21 +99,21 @@ body {
     vertical-align: 1px;
 }
 
-.noi-dung ul {
+.promo-body ul {
     margin: 0;
     padding-inline-start: 18px;
 }
 
-.noi-dung ul + h2 {
+.promo-body ul + h2 {
     margin-block-start: 16px;
 }
 
-.noi-dung li + li {
+.promo-body li + li {
     margin-block-start: 4px;
 }
 
 @media (max-width: 640px) {
-    .noi-dung {
+    .promo-body {
         grid-template-columns: 1fr;
         grid-template-rows: auto 1px auto;
         grid-template-areas:
