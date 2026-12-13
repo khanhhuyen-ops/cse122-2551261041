@@ -5,7 +5,6 @@
     --article-background: rgba(255, 255, 255, 0.95);
     --article-text: #172f3f;
     --accent-color: #0b3d5c;
-    --title-shadow: #aaaaaa;
     --sapo-background: var(--accent-color);
     --sapo-text: #ffffff;
 }
@@ -36,9 +35,9 @@ body {
 
 /* 3. Tiêu đề bài viết */
 h1 {
+    margin: 0 0 16px;
     color: var(--accent-color);
     text-align: center;
-    text-shadow: 2px 2px 4px var(--title-shadow);
 }
 
 /* 4. Đoạn dẫn nhập Sapo */
@@ -107,10 +106,9 @@ h1 {
     :root {
         --page-top: #173d51;
         --page-bottom: #0c1b26;
-        --article-background: #192a37;
-        --article-text: #e7f1f7;
-        --accent-color: #9edaf5;
-        --title-shadow: #0a1820;
-        --sapo-background: #284e65;
+        --article-background: rgba(242, 247, 250, 0.96);
+        --article-text: #172f3f;
+        --accent-color: #0b3d5c;
+        --sapo-background: var(--accent-color);
     }
 }
