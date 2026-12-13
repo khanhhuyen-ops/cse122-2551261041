@@ -121,7 +121,7 @@ body {
     margin-block-start: 16px;
 }
 
-.cot-phai h3 {
+.cot-phai h2 {
     margin: 0 0 8px;
     padding-block-end: 3px;
     border-bottom: 2px solid var(--divider-color);
