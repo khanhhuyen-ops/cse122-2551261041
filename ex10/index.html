@@ -8,30 +8,30 @@
 </head>
 <body>
     <main>
-        <article class="the-form" aria-labelledby="tieu-de">
+        <article class="contact-card" aria-labelledby="tieu-de">
             <header>
                 <h1 id="tieu-de">Liên hệ với chúng tôi</h1>
                 <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
             </header>
 
-            <form class="bieu-mau" action="index.html">
-                <div class="dong-2-cot">
-                    <div class="truong-form">
+            <form class="contact-form" action="index.html">
+                <div class="form-row">
+                    <div class="form-field">
                         <label for="ho-ten">Họ và tên</label>
                         <input id="ho-ten" name="fullname" type="text" autocomplete="name" required>
                     </div>
-                    <div class="truong-form">
+                    <div class="form-field">
                         <label for="email">Email</label>
                         <input id="email" name="email" type="email" autocomplete="email" required>
                     </div>
                 </div>
 
-                <div class="dong-2-cot">
-                    <div class="truong-form">
+                <div class="form-row">
+                    <div class="form-field">
                         <label for="so-dien-thoai">Số điện thoại</label>
                         <input id="so-dien-thoai" name="phone" type="tel" autocomplete="tel">
                     </div>
-                    <div class="truong-form">
+                    <div class="form-field">
                         <label for="chu-de">Chủ đề</label>
                         <select id="chu-de" name="subject">
                             <option value="khoa-hoc">Hỏi về khoá học</option>
@@ -41,19 +41,19 @@
                     </div>
                 </div>
 
-                <div class="truong-form">
+                <div class="form-field">
                     <label for="noi-dung">Nội dung</label>
                     <textarea id="noi-dung" name="message" rows="4" required></textarea>
                 </div>
 
-                <div class="chap-thuan">
+                <div class="form-consent">
                     <input id="dong-y" name="subscribe" value="yes" type="checkbox">
                     <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
                 </div>
 
-                <div class="cac-nut">
-                    <button class="nut-gui" type="submit">Gửi liên hệ</button>
-                    <button class="nut-nhap-lai" type="reset">Nhập lại</button>
+                <div class="form-actions">
+                    <button class="btn-submit" type="submit">Gửi liên hệ</button>
+                    <button class="btn-reset" type="reset">Nhập lại</button>
                 </div>
             </form>
         </article>
