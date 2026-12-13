@@ -36,14 +36,33 @@ h1 span {
 }
 
 /* Hình ảnh toàn cảnh */
+.hero-media {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
 img {
     display: block;
     width: 100%;
     height: auto;
     max-height: 280px;
     object-fit: cover;
-    border-radius: 8px;
-    margin: 16px 0;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    img {
+        transition: none;
+    }
+
+    img:hover {
+        transform: none;
+    }
 }
 
 /* Thanh tiêu đề phụ */
