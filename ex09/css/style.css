@@ -94,8 +94,15 @@ body {
     text-decoration: none;
 }
 
-.lien-he a:is(:hover, :focus-visible) {
+.lien-he a:hover {
     text-decoration: underline;
+}
+
+.lien-he a:focus-visible {
+    text-decoration: underline;
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+    border-radius: 2px;
 }
 
 .cot-phai {
@@ -138,6 +145,18 @@ body {
 
 .lien-ket a {
     color: var(--accent-color);
+    text-decoration: none;
+}
+
+.lien-ket a:hover {
+    text-decoration: underline;
+}
+
+.lien-ket a:focus-visible {
+    text-decoration: underline;
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+    border-radius: 2px;
 }
 
 @media (max-width: 640px) {
@@ -167,5 +186,43 @@ body {
         --divider-color: #45607a;
         --chip-background: #263f58;
         --chip-text: #daeaff;
+    }
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: #ffffff;
+        color: #000000;
+    }
+
+    .the-cv {
+        max-width: 100%;
+        border: 1px solid #cccccc;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .cot-trai {
+        background: #ffffff;
+        color: #000000;
+        border-right: 1px solid #cccccc;
+    }
+
+    .avatar {
+        border: 2px solid #000000;
+        background: #ffffff;
+        color: #000000;
+    }
+
+    .cot-phai h2,
+    .lien-ket a {
+        color: #000000;
+    }
+
+    .ky-nang li {
+        background: #ffffff;
+        color: #000000;
+        border: 1px solid #999999;
     }
 }
