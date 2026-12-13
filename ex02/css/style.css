@@ -1,10 +1,10 @@
 :root {
     color-scheme: light dark;
     --page-background: #f2f2f2;
-    --banner-start: #826513;
-    --banner-end: #694e0e;
-    --banner-text: #ffffff;
-    --photo-border: #f6e3a6;
+    --banner-start: #C9A227;
+    --banner-end: #A8861B;
+    --banner-text: #FFFFFF;
+    --photo-border: #FFFFFF;
 }
 
 /* Thiết lập chung */
@@ -86,9 +86,7 @@ p {
 @media (prefers-color-scheme: dark) {
     :root {
         --page-background: #181715;
-        --banner-start: #52401c;
-        --banner-end: #33270f;
-        --banner-text: #fff3d5;
-        --photo-border: #ad8d50;
+        --banner-text: #FFFFFF;
+        --photo-border: #FFFFFF;
     }
 }
