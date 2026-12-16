@@ -160,3 +160,231 @@ function evaluateExpression(rawExpression) {
 
     return Number(result.toPrecision(12));
 }
+
+const expressionElement = document.getElementById("expression");
+const resultElement = document.getElementById("result");
+const keypadElement = document.getElementById("keypad");
+
+const OPERATORS = new Set(["+", "−", "×", "÷", "%"]);
+
+let currentExpression = "";
+let currentResult = "0";
+let hasEvaluated = false;
+let hasError = false;
+
+/**
+ * Định dạng biểu thức có khoảng trắng thoáng quanh toán tử hai ngôi.
+ */
+function formatExpressionForDisplay(expr) {
+    return expr.replace(/([+−×÷%])/g, " $1 ").replace(/\s+/g, " ").trim();
+}
+
+function renderDisplay() {
+    if (expressionElement) {
+        expressionElement.textContent = formatExpressionForDisplay(currentExpression);
+        expressionElement.scrollLeft = expressionElement.scrollWidth;
+    }
+
+    if (resultElement) {
+        resultElement.textContent = currentResult;
+        resultElement.classList.toggle("is-error", hasError);
+        resultElement.scrollLeft = resultElement.scrollWidth;
+    }
+}
+
+function clearAll() {
+    currentExpression = "";
+    currentResult = "0";
+    hasEvaluated = false;
+    hasError = false;
+    renderDisplay();
+}
+
+function handleBackspace() {
+    if (hasError || hasEvaluated) {
+        clearAll();
+        return;
+    }
+
+    currentExpression = currentExpression.slice(0, -1);
+    currentResult = currentExpression ? currentResult : "0";
+    renderDisplay();
+}
+
+function appendDigitOrDot(char) {
+    if (hasError || hasEvaluated) {
+        currentExpression = "";
+        currentResult = "0";
+        hasEvaluated = false;
+        hasError = false;
+    }
+
+    if (char === ".") {
+        const lastSegment = currentExpression.split(/[+−×÷%()]/).pop() || "";
+        if (lastSegment.includes(".")) {
+            return;
+        }
+        if (lastSegment === "") {
+            currentExpression += "0";
+        }
+    }
+
+    const lastChar = currentExpression.slice(-1);
+    if (lastChar === ")") {
+        currentExpression += "×";
+    }
+
+    currentExpression += char;
+    renderDisplay();
+}
+
+function appendOperator(op) {
+    if (hasError) {
+        clearAll();
+    }
+
+    if (hasEvaluated) {
+        currentExpression = currentResult.replace(/-/g, "−");
+        hasEvaluated = false;
+    }
+
+    if (currentExpression === "") {
+        if (op === "−") {
+            currentExpression = "−";
+            renderDisplay();
+        }
+        return;
+    }
+
+    const lastChar = currentExpression.slice(-1);
+    if (OPERATORS.has(lastChar)) {
+        currentExpression = currentExpression.slice(0, -1) + op;
+    } else if (lastChar === "(" && op !== "−") {
+        return;
+    } else {
+        currentExpression += op;
+    }
+
+    renderDisplay();
+}
+
+function appendSmartParenthesis() {
+    if (hasError || hasEvaluated) {
+        currentExpression = "";
+        currentResult = "0";
+        hasEvaluated = false;
+        hasError = false;
+    }
+
+    const openCount = (currentExpression.match(/\(/g) || []).length;
+    const closeCount = (currentExpression.match(/\)/g) || []).length;
+    const lastChar = currentExpression.slice(-1);
+
+    const canClose = openCount > closeCount && lastChar !== "" && !OPERATORS.has(lastChar) && lastChar !== "(";
+
+    if (canClose) {
+        currentExpression += ")";
+    } else {
+        if (lastChar && ((lastChar >= "0" && lastChar <= "9") || lastChar === ")")) {
+            currentExpression += "×(";
+        } else {
+            currentExpression += "(";
+        }
+    }
+
+    renderDisplay();
+}
+
+function appendExplicitParenthesis(paren) {
+    if (hasError || hasEvaluated) {
+        currentExpression = "";
+        currentResult = "0";
+        hasEvaluated = false;
+        hasError = false;
+    }
+
+    const lastChar = currentExpression.slice(-1);
+    if (paren === "(" && lastChar && ((lastChar >= "0" && lastChar <= "9") || lastChar === ")")) {
+        currentExpression += "×(";
+    } else {
+        currentExpression += paren;
+    }
+
+    renderDisplay();
+}
+
+function calculateResult() {
+    if (!currentExpression) {
+        return;
+    }
+
+    try {
+        const value = evaluateExpression(currentExpression);
+        currentResult = String(value);
+        hasError = false;
+        hasEvaluated = true;
+    } catch (error) {
+        currentResult = error instanceof Error ? error.message : "Lỗi biểu thức";
+        hasError = true;
+        hasEvaluated = true;
+    }
+
+    renderDisplay();
+}
+
+if (keypadElement) {
+    keypadElement.addEventListener("click", (event) => {
+        const button = event.target.closest("button.key");
+        if (!button) {
+            return;
+        }
+
+        const { action, value } = button.dataset;
+
+        if (action === "clear") {
+            clearAll();
+        } else if (action === "paren") {
+            appendSmartParenthesis();
+        } else if (action === "equals") {
+            calculateResult();
+        } else if (value) {
+            if (OPERATORS.has(value)) {
+                appendOperator(value);
+            } else {
+                appendDigitOrDot(value);
+            }
+        }
+    });
+}
+
+document.addEventListener("keydown", (event) => {
+    const { key } = event;
+
+    if (key >= "0" && key <= "9") {
+        appendDigitOrDot(key);
+    } else if (key === ".") {
+        appendDigitOrDot(".");
+    } else if (key === "+") {
+        appendOperator("+");
+    } else if (key === "-") {
+        appendOperator("−");
+    } else if (key === "*") {
+        appendOperator("×");
+    } else if (key === "/") {
+        event.preventDefault();
+        appendOperator("÷");
+    } else if (key === "%") {
+        appendOperator("%");
+    } else if (key === "(" || key === ")") {
+        appendExplicitParenthesis(key);
+    } else if (key === "Enter" || key === "=") {
+        event.preventDefault();
+        calculateResult();
+    } else if (key === "Backspace") {
+        handleBackspace();
+    } else if (key === "Escape" || key.toLowerCase() === "c") {
+        clearAll();
+    }
+});
+
+renderDisplay();
