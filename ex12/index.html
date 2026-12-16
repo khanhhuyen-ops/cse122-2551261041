@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng In lịch tờ truyền thống theo Ngày – Tháng – Năm sử dụng HTML5, CSS3 và JavaScript với Intl.DateTimeFormat.">
+    <title>Bài 12 – Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="calendar-card">
+        <h1 class="sr-only">Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</h1>
+
+        <section class="calendar-sheet" aria-label="Tờ lịch bloc" aria-live="polite">
+            <p id="calendar-year" class="calendar-year">2026</p>
+            <p id="calendar-month" class="calendar-month">Tháng 12</p>
+            <p id="calendar-day" class="calendar-day">24</p>
+            <p id="calendar-weekday" class="calendar-weekday">Thứ Năm</p>
+        </section>
+
+        <p id="greeting-text" class="greeting-text" aria-live="polite">Chào buổi sáng!</p>
+
+        <form id="calendar-form" class="calendar-form" novalidate>
+            <div class="field-group">
+                <label class="field-label" for="day-input">Ngày</label>
+                <input
+                    id="day-input"
+                    class="field-input"
+                    name="day"
+                    type="number"
+                    min="1"
+                    max="31"
+                    inputmode="numeric"
+                    required
+                >
+            </div>
+
+            <div class="field-group">
+                <label class="field-label" for="month-input">Tháng</label>
+                <input
+                    id="month-input"
+                    class="field-input"
+                    name="month"
+                    type="number"
+                    min="1"
+                    max="12"
+                    inputmode="numeric"
+                    required
+                >
+            </div>
+
+            <div class="field-group">
+                <label class="field-label" for="year-input">Năm</label>
+                <input
+                    id="year-input"
+                    class="field-input field-input-year"
+                    name="year"
+                    type="number"
+                    min="1"
+                    max="9999"
+                    inputmode="numeric"
+                    required
+                >
+            </div>
+
+            <button class="submit-btn" type="submit">In lịch</button>
+        </form>
+
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
