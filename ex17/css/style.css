@@ -1,0 +1,112 @@
+:root {
+    color-scheme: light dark;
+    --page-background: #fff7ed;
+    --card-background: #ffffff;
+    --card-border: #fed7aa;
+    --accent-orange: #c2410c;
+    --accent-orange-hover: #9a3412;
+    --text-primary: #1f2937;
+    --text-muted: #64748b;
+    --input-border: #d1d5db;
+    --valid-color: #16a34a;
+    --invalid-color: #dc2626;
+    --invalid-bg: #fef2f2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 32px 16px;
+    display: grid;
+    place-items: center;
+    background-color: var(--page-background);
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.register-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 560px;
+    padding: 28px 30px;
+    background-color: var(--card-background);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(194, 65, 12, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-header h1 {
+    margin: 0 0 4px;
+    color: var(--accent-orange);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.form-header p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 13.5px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-label {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid var(--input-border);
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: var(--text-primary);
+    font: inherit;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--accent-orange);
+}
+
+.btn-submit {
+    width: 100%;
+    margin-top: 4px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--accent-orange);
+    color: #ffffff;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--accent-orange-hover);
+}
