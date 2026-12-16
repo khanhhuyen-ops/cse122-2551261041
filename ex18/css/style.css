@@ -121,3 +121,36 @@ body {
     margin-bottom: 6px;
     break-inside: avoid;
 }
+
+@media (max-width: 700px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .article-card {
+        padding: 20px 18px;
+    }
+
+    .article-header h1 {
+        font-size: 26px;
+    }
+
+    .article-columns {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .article-text p {
+        text-align: start;
+    }
+
+    .dish-list {
+        columns: 1;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #1a1714;
+    }
+}
