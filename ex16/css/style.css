@@ -118,3 +118,138 @@ body {
 .btn-add:hover {
     background-color: var(--accent-purple-hover);
 }
+
+.todo-list {
+    margin: 0;
+    padding: 0 24px;
+    list-style: none;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--divider-color);
+}
+
+.todo-toggle {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.check-box {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--checkbox-border);
+    border-radius: 5px;
+    background-color: transparent;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.task-text {
+    overflow-wrap: anywhere;
+    color: var(--text-primary);
+    transition: color 0.15s ease;
+}
+
+.todo-item.done .check-box {
+    background-color: var(--accent-purple);
+    border-color: var(--accent-purple);
+}
+
+.todo-item.done .task-text {
+    color: var(--text-done);
+    text-decoration: line-through;
+}
+
+.btn-delete {
+    padding: 5px 12px;
+    border: 0;
+    border-radius: 6px;
+    background-color: var(--delete-bg);
+    color: var(--delete-text);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: filter 0.15s ease;
+}
+
+.btn-delete:hover {
+    filter: brightness(0.95);
+}
+
+.empty-state {
+    padding: 20px 0;
+    color: var(--text-muted);
+    font-style: italic;
+    text-align: center;
+}
+
+.app-footer {
+    padding: 14px 24px 18px;
+}
+
+.task-counter {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.todo-app :is(button):focus-visible {
+    outline: 2px solid var(--accent-purple);
+    outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .app-header,
+    .todo-form,
+    .app-footer {
+        padding-inline: 16px;
+    }
+
+    .todo-list {
+        padding-inline: 16px;
+    }
+
+    .todo-form {
+        flex-direction: column;
+    }
+
+    .btn-add {
+        width: 100%;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #111827;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-add,
+    .btn-delete,
+    .check-box,
+    .task-text {
+        transition: none;
+    }
+}
