@@ -88,3 +88,39 @@ body {
     color: var(--keyword-red);
     font-weight: 700;
 }
+
+@media (max-width: 720px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .landmark-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px 16px;
+    }
+
+    .landmark-photo {
+        max-width: 340px;
+        margin-inline: auto;
+    }
+
+    .landmark-title {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .content-box {
+        padding: 14px 16px;
+    }
+
+    .content-box p {
+        text-align: start;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #1a1612;
+    }
+}
