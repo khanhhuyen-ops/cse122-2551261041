@@ -1,0 +1,123 @@
+:root {
+    color-scheme: light dark;
+    --page-background: #faf6f0;
+    --card-background: #fffcf7;
+    --text-color: #222222;
+    --accent-orange: #E65100;
+    --aside-border: #2E7D32;
+    --aside-background: #f4fbf4;
+    --aside-title: #2E7D32;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 28px 16px;
+    display: grid;
+    place-items: start center;
+    background-color: var(--page-background);
+    color: var(--text-color);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.article-page {
+    width: 100%;
+    max-width: 860px;
+}
+
+.article-card {
+    padding: 28px 32px;
+    background-color: var(--card-background);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.article-header h1 {
+    margin: 0;
+    color: var(--accent-orange);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.article-header h1 span {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.6em;
+    font-weight: 400;
+}
+
+.article-columns {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.article-text p {
+    margin: 0 0 14px;
+    text-align: justify;
+}
+
+.article-text p:last-child {
+    margin-bottom: 0;
+}
+
+.article-text p:first-of-type::first-letter {
+    float: left;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 0.85;
+    color: var(--accent-orange);
+    padding: 0.1rem 0.45rem 0 0;
+}
+
+.article-media {
+    margin: 0;
+}
+
+.article-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.regional-box {
+    padding: 16px 22px;
+    border: 2px solid var(--aside-border);
+    border-radius: 8px;
+    background-color: var(--aside-background);
+}
+
+.regional-box h2 {
+    margin: 0 0 10px;
+    color: var(--aside-title);
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.dish-list {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    column-gap: 32px;
+}
+
+.dish-list li {
+    margin-bottom: 6px;
+    break-inside: avoid;
+}
