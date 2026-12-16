@@ -110,3 +110,72 @@ body {
 .btn-submit:hover {
     background-color: var(--accent-orange-hover);
 }
+
+.btn-submit:focus-visible {
+    outline: 2px solid var(--accent-orange);
+    outline-offset: 2px;
+}
+
+.form-input.is-valid {
+    border-color: var(--valid-color);
+    background-color: #ffffff;
+}
+
+.form-input.is-invalid {
+    border-color: var(--invalid-color);
+    background-color: var(--invalid-bg);
+}
+
+.feedback {
+    min-height: 18px;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.feedback.is-valid {
+    color: var(--valid-color);
+}
+
+.feedback.is-invalid {
+    color: var(--invalid-color);
+}
+
+.form-success {
+    margin: 0;
+    padding: 12px 14px;
+    border: 1px solid #86efac;
+    border-radius: 8px;
+    background-color: #f0fdf4;
+    color: #15803d;
+    font-weight: 600;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .register-card {
+        padding: 20px 16px;
+        gap: 14px;
+    }
+
+    .form-header h1 {
+        font-size: 20px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #1c1917;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .form-input,
+    .btn-submit {
+        transition: none;
+    }
+}
