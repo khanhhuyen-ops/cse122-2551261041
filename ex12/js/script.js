@@ -56,11 +56,82 @@ const syncFormInputs = (date) => {
     yearInput.value = String(date.getFullYear());
 };
 
+const showError = (message) => {
+    if (!formError) {
+        return;
+    }
+    formError.textContent = message;
+    formError.hidden = false;
+};
+
+const clearError = () => {
+    if (!formError) {
+        return;
+    }
+    formError.textContent = "";
+    formError.hidden = true;
+};
+
+const parseStrictInteger = (rawValue) => {
+    const trimmed = String(rawValue).trim();
+    if (!/^\d+$/.test(trimmed)) {
+        return null;
+    }
+    return Number.parseInt(trimmed, 10);
+};
+
+const createValidatedDate = (day, month, year) => {
+    if (year < 1 || year > 9999 || month < 1 || month > 12 || day < 1 || day > 31) {
+        return null;
+    }
+    const candidate = new Date(year, month - 1, day);
+    candidate.setFullYear(year, month - 1, day);
+    if (
+        candidate.getFullYear() !== year ||
+        candidate.getMonth() !== month - 1 ||
+        candidate.getDate() !== day
+    ) {
+        return null;
+    }
+    return candidate;
+};
+
+const handleFormSubmit = (event) => {
+    event.preventDefault();
+    if (!dayInput || !monthInput || !yearInput) {
+        return;
+    }
+
+    const day = parseStrictInteger(dayInput.value);
+    const month = parseStrictInteger(monthInput.value);
+    const year = parseStrictInteger(yearInput.value);
+
+    if (day === null || month === null || year === null) {
+        showError("Vui lòng nhập đầy đủ Ngày, Tháng, Năm bằng số nguyên hợp lệ.");
+        return;
+    }
+
+    const validDate = createValidatedDate(day, month, year);
+    if (!validDate) {
+        showError(`Ngày ${day}/${month}/${year} không tồn tại trên lịch. Vui lòng kiểm tra lại.`);
+        return;
+    }
+
+    clearError();
+    renderCalendar(validDate);
+    renderGreeting(new Date());
+};
+
 const initCalendar = () => {
     const today = new Date();
     renderCalendar(today);
     renderGreeting(today);
     syncFormInputs(today);
+
+    if (calendarForm) {
+        calendarForm.addEventListener("submit", handleFormSubmit);
+        calendarForm.addEventListener("input", clearError);
+    }
 };
 
 initCalendar();
