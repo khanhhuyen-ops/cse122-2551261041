@@ -105,3 +105,58 @@ body {
     color: var(--intro-text);
     text-align: center;
 }
+
+.wonder-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(46, 125, 50, 0.14);
+}
+
+@media (max-width: 900px) {
+    .wonders-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .page-header {
+        padding: 14px 12px;
+    }
+
+    .page-header h1 {
+        font-size: 20px;
+    }
+
+    .intro-text {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+    .wonders-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #111a14;
+        --surface-background: #ffffff;
+        --header-background: #2E7D32;
+        --header-text: #FFEB3B;
+        --intro-text: #1b5e20;
+        --accent-green: #2E7D32;
+        --card-border: #e0e6df;
+        --body-text: #334155;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wonder-card {
+        transition: none;
+    }
+
+    .wonder-card:hover {
+        transform: none;
+    }
+}
