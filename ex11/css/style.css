@@ -1,0 +1,48 @@
+:root {
+    --bg-page: #0f172a;
+    --bg-card: #1e293b;
+    --text-primary: #e2e8f0;
+    --text-muted: #94a3b8;
+    --card-radius: 10px;
+    --grid-gap: 18px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.gallery-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 36px 20px 48px;
+}
+
+.gallery-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.gallery-title {
+    margin: 0 0 8px;
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+}
+
+.gallery-subtitle {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
