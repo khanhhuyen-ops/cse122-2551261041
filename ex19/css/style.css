@@ -1,0 +1,90 @@
+:root {
+    color-scheme: light dark;
+    --page-background: #faf7f2;
+    --card-background: #ffffff;
+    --text-color: #222222;
+    --title-gold: #C9A227;
+    --dashed-orange: #E07B00;
+    --keyword-red: #c62828;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 32px 16px;
+    display: grid;
+    place-items: start center;
+    background-color: var(--page-background);
+    color: var(--text-color);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.landmark-page {
+    width: 100%;
+    max-width: 880px;
+}
+
+.landmark-card {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 28px;
+    align-items: start;
+    padding: 28px;
+    background-color: var(--card-background);
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.landmark-media {
+    margin: 0;
+}
+
+.landmark-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+.landmark-content {
+    min-width: 0;
+}
+
+.landmark-title {
+    margin: 0 0 16px;
+    color: var(--title-gold);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-shadow: 1px 1px 0 #ffffff, 2px 3px 5px rgba(139, 90, 0, 0.45);
+}
+
+.content-box {
+    padding: 18px 22px;
+    border: 2px dashed var(--dashed-orange);
+    border-radius: 8px;
+    background-color: #fffdf9;
+}
+
+.content-box p {
+    margin: 0 0 14px;
+    text-align: justify;
+}
+
+.content-box p:last-child {
+    margin-bottom: 0;
+}
+
+.keyword {
+    color: var(--keyword-red);
+    font-weight: 700;
+}
