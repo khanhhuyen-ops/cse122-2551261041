@@ -65,3 +65,42 @@ function renderClockDigits(hours, minutes, seconds) {
         clockTimeElement.setAttribute("aria-label", formatted);
     }
 }
+
+/**
+ * Xác định lời chào theo khung giờ hiện tại của hệ thống.
+ */
+function getGreetingByHour(hour) {
+    if (hour < 12) {
+        return "Chào buổi sáng";
+    }
+    if (hour < 18) {
+        return "Chào buổi chiều";
+    }
+    return "Chào buổi tối";
+}
+
+/**
+ * Cập nhật đồng hồ thời gian thực và lời chào mỗi giây.
+ */
+function updateClock() {
+    const now = new Date();
+    const hours = now.getHours();
+    const minutes = now.getMinutes();
+    const seconds = now.getSeconds();
+
+    renderClockDigits(hours, minutes, seconds);
+
+    if (greetingTextElement) {
+        const nextGreeting = getGreetingByHour(hours);
+        if (greetingTextElement.textContent !== nextGreeting) {
+            greetingTextElement.textContent = nextGreeting;
+        }
+    }
+}
+
+updateClock();
+const clockTimerId = setInterval(updateClock, 1000);
+
+window.addEventListener("beforeunload", () => {
+    clearInterval(clockTimerId);
+});
