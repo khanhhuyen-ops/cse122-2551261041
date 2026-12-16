@@ -89,3 +89,79 @@ body {
     font-size: 18px;
     font-weight: 700;
 }
+
+.greeting-text {
+    margin: 16px 0;
+    color: var(--accent-red);
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.calendar-form {
+    border: 2px solid var(--accent-blue);
+    border-radius: 8px;
+    padding: 14px 16px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--sheet-bg);
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.field-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.field-input {
+    width: 66px;
+    padding: 6px 8px;
+    border: 1px solid var(--input-border);
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+    color: var(--text-dark);
+    background-color: var(--sheet-bg);
+}
+
+.field-input-year {
+    width: 78px;
+}
+
+.submit-btn {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--btn-bg);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.25;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: var(--btn-bg-hover);
+}
+
+.form-error {
+    margin: 12px 0 0;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    color: var(--accent-red);
+    font-size: 13px;
+    text-align: center;
+}
