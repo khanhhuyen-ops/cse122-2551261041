@@ -1,0 +1,107 @@
+:root {
+    color-scheme: light dark;
+    --page-background: #f5f7f5;
+    --surface-background: #ffffff;
+    --header-background: #2E7D32;
+    --header-text: #FFEB3B;
+    --intro-text: #1b5e20;
+    --accent-green: #2E7D32;
+    --card-border: #e0e6df;
+    --body-text: #334155;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--page-background);
+    color: var(--body-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.page-wrapper {
+    max-width: 1080px;
+    margin-inline: auto;
+    background-color: var(--surface-background);
+    min-height: 100vh;
+    min-height: 100dvh;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.page-header {
+    background-color: var(--header-background);
+    color: var(--header-text);
+    text-align: center;
+    padding: 18px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.intro-text {
+    margin: 0;
+    padding: 14px 24px;
+    color: var(--intro-text);
+    font-style: italic;
+    font-size: 15px;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.wonders-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
+
+.wonder-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--surface-background);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.wonder-image {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--accent-green);
+}
+
+.wonder-body {
+    padding: 12px 14px 16px;
+}
+
+.wonder-title {
+    margin: 0 0 6px;
+    color: var(--intro-text);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.wonder-description {
+    margin: 0;
+    color: var(--body-text);
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+.noscript-note {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: var(--intro-text);
+    text-align: center;
+}
