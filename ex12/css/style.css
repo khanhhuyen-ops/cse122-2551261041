@@ -165,3 +165,31 @@ body {
     font-size: 13px;
     text-align: center;
 }
+
+.field-input:focus-visible,
+.submit-btn:focus-visible {
+    outline: 2px solid var(--accent-blue);
+    outline-offset: 2px;
+}
+
+@media (max-width: 440px) {
+    .calendar-card {
+        padding: 18px;
+    }
+
+    .calendar-form {
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .submit-btn {
+        width: 100%;
+        margin-top: 4px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .submit-btn {
+        transition: none;
+    }
+}
