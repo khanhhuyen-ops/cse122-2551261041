@@ -82,3 +82,65 @@ function renderTasks() {
     todoList.replaceChildren(fragment);
     updateCounter();
 }
+
+function addTask(rawText) {
+    const text = rawText.trim();
+    if (!text) {
+        return;
+    }
+
+    tasks.push({
+        id: nextTaskId,
+        text,
+        done: false,
+    });
+    nextTaskId += 1;
+
+    renderTasks();
+}
+
+function toggleTask(taskId) {
+    tasks = tasks.map((task) =>
+        task.id === taskId ? { ...task, done: !task.done } : task
+    );
+    renderTasks();
+}
+
+function deleteTask(taskId) {
+    tasks = tasks.filter((task) => task.id !== taskId);
+    renderTasks();
+}
+
+if (todoForm && taskInput) {
+    todoForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        addTask(taskInput.value);
+        taskInput.value = "";
+        taskInput.focus();
+    });
+}
+
+if (todoList) {
+    todoList.addEventListener("click", (event) => {
+        const actionButton = event.target.closest("button[data-action]");
+        if (!actionButton) {
+            return;
+        }
+
+        const listItem = actionButton.closest("li.todo-item");
+        if (!listItem) {
+            return;
+        }
+
+        const taskId = Number(listItem.dataset.id);
+        const { action } = actionButton.dataset;
+
+        if (action === "toggle") {
+            toggleTask(taskId);
+        } else if (action === "delete") {
+            deleteTask(taskId);
+        }
+    });
+}
+
+renderTasks();
