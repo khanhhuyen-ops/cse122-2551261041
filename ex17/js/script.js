@@ -128,3 +128,64 @@ function validateConfirmPassword() {
 
     return applyFieldState(confirmPasswordInput, feedbackElements.confirmPassword, { valid: true });
 }
+
+function hideSuccessMessage() {
+    if (formSuccess) {
+        formSuccess.hidden = true;
+        formSuccess.textContent = "";
+    }
+}
+
+if (fullnameInput) {
+    fullnameInput.addEventListener("input", () => {
+        hideSuccessMessage();
+        validateFullname();
+    });
+}
+
+if (emailInput) {
+    emailInput.addEventListener("input", () => {
+        hideSuccessMessage();
+        validateEmail();
+    });
+}
+
+if (passwordInput) {
+    passwordInput.addEventListener("input", () => {
+        hideSuccessMessage();
+        validatePassword();
+
+        if (confirmPasswordInput && (confirmPasswordInput.value.length > 0 || confirmPasswordInput.classList.contains("is-invalid"))) {
+            validateConfirmPassword();
+        }
+    });
+}
+
+if (confirmPasswordInput) {
+    confirmPasswordInput.addEventListener("input", () => {
+        hideSuccessMessage();
+        validateConfirmPassword();
+    });
+}
+
+if (form) {
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const isFullnameValid = validateFullname();
+        const isEmailValid = validateEmail();
+        const isPasswordValid = validatePassword();
+        const isConfirmValid = validateConfirmPassword();
+
+        if (!isFullnameValid || !isEmailValid || !isPasswordValid || !isConfirmValid) {
+            hideSuccessMessage();
+            form.querySelector(".form-input.is-invalid")?.focus();
+            return;
+        }
+
+        if (formSuccess) {
+            formSuccess.textContent = `✓ Đăng ký tài khoản thành công cho ${fullnameInput.value.trim()} (${emailInput.value.trim()})!`;
+            formSuccess.hidden = false;
+        }
+    });
+}
