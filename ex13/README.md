@@ -1,6 +1,6 @@
 # Bài 13 – Đồng hồ số điện tử thời gian thực (`setInterval`)
 
-Trang dùng HTML5, CSS3 và JavaScript để hiển thị **đồng hồ điện tử thời gian thực** theo định dạng `hh:mm:ss` dạng LED 7 thanh trên khung nền đen (`#000000`), kèm lời chào tự động theo khung giờ hệ thống. Ứng dụng tách chữ số hàng chục (`Math.floor(n / 10)`) và hàng đơn vị (`n % 10`) để ánh xạ sang các tệp ảnh `images/00.gif` → `images/09.gif`, ngăn cách bởi hai dấu hai chấm nhấp nháy `images/haicham.gif`, và cập nhật mỗi giây bằng `setInterval(updateClock, 1000)`.
+Trang dùng HTML5, CSS3 và JavaScript để hiển thị **đồng hồ điện tử thời gian thực** theo định dạng `hh:mm:ss` dạng LED 7 thanh trên khung nền đen (`#000000`), kèm lời chào màu đỏ `#c62828` tự động theo khung giờ hệ thống. Ứng dụng tách chữ số hàng chục (`Math.floor(n / 10)`) và hàng đơn vị (`n % 10`) để ánh xạ sang các tệp ảnh `images/00.gif` → `images/09.gif`, ngăn cách bởi hai dấu hai chấm nhấp nháy `images/haicham.gif`, và cập nhật mỗi giây bằng `setInterval(updateClock, 1000)`.
 
 ## Cấu trúc thư mục
 
@@ -8,6 +8,8 @@ Trang dùng HTML5, CSS3 và JavaScript để hiển thị **đồng hồ điện
 ex13/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex13-desktop.png
 ├── css/
 │   └── style.css
 ├── images/
@@ -26,7 +28,7 @@ ex13/
     └── script.js
 ```
 
-`index.html` định nghĩa khung đồng hồ 8 ảnh LED (`hh:mm:ss`) và thẻ lời chào; `css/style.css` thiết lập khung đồng hồ nền đen bo góc, thẻ lời chào nền trắng chữ đỏ serif (`Times New Roman`), bố cục đáp ứng cho màn hình nhỏ và chế độ sáng/tối; `js/script.js` tách chữ số, ánh xạ sang tệp ảnh GIF, cập nhật lời chào theo giờ và chạy vòng lặp `setInterval` mỗi giây; `images/` chứa 10 ảnh chữ số LED 7 thanh (`00.gif` → `09.gif`) và ảnh dấu hai chấm nhấp nháy (`haicham.gif`).
+`index.html` định nghĩa khung đồng hồ 8 ảnh LED (`hh:mm:ss`), thẻ lời chào (`role="status"`) và nạp script với `defer`; `css/style.css` thiết lập khung đồng hồ nền đen bo góc, thẻ lời chào nền trắng chữ đỏ `#c62828` (`Times New Roman`), bố cục đáp ứng cho màn hình nhỏ và chế độ sáng/tối; `js/script.js` tách chữ số, ánh xạ sang tệp ảnh GIF, cập nhật lời chào theo giờ và chạy vòng lặp `setInterval` mỗi giây; `images/` chứa 10 ảnh chữ số LED 7 thanh (`00.gif` → `09.gif`) và ảnh dấu hai chấm nhấp nháy (`haicham.gif`).
 
 ## Cách chạy
 
@@ -37,9 +39,13 @@ Start-Process .\index.html
 ```
 
 Khi mở trang, đồng hồ hiển thị ngay thời gian hiện tại của hệ thống và tự động nhảy mỗi giây. Khung lời chào bên dưới tự động thay đổi theo khung giờ:
-- `00:00 – 11:59`: **Chào buổi sáng**
-- `12:00 – 17:59`: **Chào buổi chiều**
-- `18:00 – 23:59`: **Chào buổi tối**
+- `00:00 – 11:59`: **Chào buổi sáng!**
+- `12:00 – 17:59`: **Chào buổi chiều!**
+- `18:00 – 23:59`: **Chào buổi tối!**
+
+## Ảnh giao diện
+
+![Đồng hồ số điện tử thời gian thực trên máy tính](assets/ex13-desktop.png)
 
 ## Tác giả & Liên hệ
 
