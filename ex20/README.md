@@ -8,6 +8,8 @@ Trang dùng HTML5, CSS3 và JavaScript nâng cấp bài tập hiệu ứng ảnh
 ex20/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex20-desktop.png
 ├── css/
 │   └── style.css
 ├── images/
@@ -29,6 +31,10 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 ```powershell
 Start-Process .\index.html
 ```
+
+## Ảnh giao diện
+
+![Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter trên máy tính](assets/ex20-desktop.png)
 
 ## Tác giả & Liên hệ
 
