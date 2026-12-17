@@ -8,6 +8,8 @@ Trang dùng HTML5 và CSS3 để trình bày bài viết ẩm thực **“Bông 
 ex18/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex18-desktop.png
 ├── css/
 │   └── style.css
 └── images/
@@ -23,6 +25,10 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 ```powershell
 Start-Process .\index.html
 ```
+
+## Ảnh giao diện
+
+![Bài viết Bông điên điển và hộp Hương vị miền Nam trên máy tính](assets/ex18-desktop.png)
 
 Trên màn hình máy tính, bài viết hiển thị 2 cột tỉ lệ `2fr : 1fr` và hộp đặc sản chia 2 cột; trên màn hình hẹp (`<= 700px`), cả phần bài viết lẫn danh sách đặc sản tự động chuyển sang 1 cột để dễ đọc.
 
