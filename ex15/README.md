@@ -8,6 +8,8 @@ Trang dùng HTML5, CSS3 và JavaScript để mô phỏng **máy tính bỏ túi 
 ex15/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex15-desktop.png
 ├── css/
 │   └── style.css
 └── js/
@@ -29,6 +31,10 @@ Bạn có thể bấm trực tiếp trên bàn phím ảo hoặc nhập từ bà
 - Toán tử `+`, `-`, `*`, `/`, `%`
 - `Enter` hoặc `=` để tính kết quả
 - `Backspace` để xóa từng ký tự, `Esc` hoặc `C` để xóa sạch màn hình
+
+## Ảnh giao diện
+
+![Máy tính bỏ túi đơn giản trên máy tính](assets/ex15-desktop.png)
 
 ## Tác giả & Liên hệ
 
