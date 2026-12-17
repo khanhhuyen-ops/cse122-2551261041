@@ -8,6 +8,8 @@ Trang dùng HTML5, CSS3 và JavaScript để xây dựng biểu mẫu **Đăng k
 ex17/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex17-desktop.png
 ├── css/
 │   └── style.css
 └── js/
@@ -29,6 +31,10 @@ Quy tắc kiểm tra áp dụng cho từng trường:
 - **Email:** Đúng định dạng email chuẩn (có `@` và tên miền phía sau, ví dụ `an.nv@tlu.edu.vn`).
 - **Mật khẩu:** Ít nhất 6 ký tự.
 - **Xác nhận mật khẩu:** Không rỗng và khớp chính xác với ô Mật khẩu (tự động kiểm tra lại khi sửa ô Mật khẩu).
+
+## Ảnh giao diện
+
+![Biểu mẫu Đăng ký tài khoản trên máy tính](assets/ex17-desktop.png)
 
 ## Tác giả & Liên hệ
 
