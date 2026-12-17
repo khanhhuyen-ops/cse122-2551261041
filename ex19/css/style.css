@@ -121,6 +121,17 @@ body {
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --page-background: #1a1612;
+        --page-background: #141210;
+        --card-background: #211d19;
+        --text-color: #f3ede6;
+        --keyword-red: #f87171;
+    }
+
+    .landmark-title {
+        text-shadow: 1px 1px 0 #141210, 2px 3px 6px rgba(0, 0, 0, 0.7);
+    }
+
+    .content-box {
+        background-color: #29231d;
     }
 }
