@@ -8,6 +8,8 @@ Trang dùng HTML5 và CSS3 để giới thiệu địa danh **“Mũi Né – Hu
 ex19/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex19-desktop.png
 ├── css/
 │   └── style.css
 └── images/
@@ -23,6 +25,10 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 ```powershell
 Start-Process .\index.html
 ```
+
+## Ảnh giao diện
+
+![Trang địa danh Mũi Né – Huyền bí và quyến rũ trên máy tính](assets/ex19-desktop.png)
 
 Trên màn hình rộng, trang hiển thị 2 cột ảnh trái (`300px`) – nội dung phải (`1fr`); trên màn hình hẹp (`<= 720px`), ảnh và nội dung tự xếp thành 1 cột cân đối.
 
