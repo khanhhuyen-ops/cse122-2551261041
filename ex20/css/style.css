@@ -128,6 +128,11 @@ body {
     color: #ffffff;
 }
 
+.effect-btn.is-active:hover {
+    background-color: var(--btn-active);
+    filter: brightness(1.08);
+}
+
 /* 13 hiệu ứng CSS3 Filter, Transform & SVG Filter */
 .effect-gray {
     filter: grayscale(1);

@@ -1,5 +1,6 @@
 const previewImage = document.getElementById("preview-image");
 const controlsBar = document.getElementById("controls-bar");
+const effectStatus = document.getElementById("effect-status");
 
 const EFFECT_CLASSES = [
     "effect-gray",
@@ -33,6 +34,10 @@ function applyEffect(effectName, activeButton) {
         const isSelected = btn === activeButton;
         btn.classList.toggle("is-active", isSelected);
         btn.setAttribute("aria-pressed", String(isSelected));
+    }
+
+    if (effectStatus && activeButton) {
+        effectStatus.textContent = `Hiệu ứng đang áp dụng: ${activeButton.textContent}`;
     }
 }
 
