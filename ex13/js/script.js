@@ -71,12 +71,12 @@ function renderClockDigits(hours, minutes, seconds) {
  */
 function getGreetingByHour(hour) {
     if (hour < 12) {
-        return "Chào buổi sáng";
+        return "Chào buổi sáng!";
     }
     if (hour < 18) {
-        return "Chào buổi chiều";
+        return "Chào buổi chiều!";
     }
-    return "Chào buổi tối";
+    return "Chào buổi tối!";
 }
 
 /**
@@ -99,8 +99,4 @@ function updateClock() {
 }
 
 updateClock();
-const clockTimerId = setInterval(updateClock, 1000);
-
-window.addEventListener("beforeunload", () => {
-    clearInterval(clockTimerId);
-});
+setInterval(updateClock, 1000);
