@@ -140,14 +140,14 @@ body {
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --page-background: #111a14;
-        --surface-background: #ffffff;
+        --page-background: #0f1712;
+        --surface-background: #18231c;
         --header-background: #2E7D32;
         --header-text: #FFEB3B;
-        --intro-text: #1b5e20;
+        --intro-text: #86efac;
         --accent-green: #2E7D32;
-        --card-border: #e0e6df;
-        --body-text: #334155;
+        --card-border: #2c3e32;
+        --body-text: #e2e8f0;
     }
 }
 

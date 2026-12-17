@@ -69,6 +69,7 @@ function createWonderCard(wonder) {
     image.width = wonder.width;
     image.height = wonder.height;
     image.loading = "lazy";
+    image.decoding = "async";
 
     const body = document.createElement("div");
     body.className = "wonder-body";
