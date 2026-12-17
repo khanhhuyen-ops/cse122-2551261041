@@ -151,6 +151,10 @@ body {
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --page-background: #1a1714;
+        --page-background: #141210;
+        --card-background: #211d19;
+        --text-color: #f3ede6;
+        --aside-background: #18271b;
+        --aside-title: #86efac;
     }
 }
