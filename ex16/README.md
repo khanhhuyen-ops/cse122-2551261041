@@ -8,6 +8,8 @@ Trang dùng HTML5, CSS3 và JavaScript để xây dựng **ứng dụng Danh sá
 ex16/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex16-desktop.png
 ├── css/
 │   └── style.css
 └── js/
@@ -23,6 +25,10 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 ```powershell
 Start-Process .\index.html
 ```
+
+## Ảnh giao diện
+
+![Ứng dụng Danh sách việc cần làm trên máy tính](assets/ex16-desktop.png)
 
 Khi mở trang, danh sách khởi tạo sẵn 3 công việc mẫu (1 việc đã hoàn thành, 2 việc chưa hoàn thành). Nhập nội dung công việc mới và nhấn **Thêm** (hoặc `Enter`) để thêm vào danh sách; bấm vào ô vuông hoặc tên công việc để đánh dấu hoàn thành/chưa hoàn thành; bấm **Xoá** để loại bỏ công việc khỏi danh sách.
 
