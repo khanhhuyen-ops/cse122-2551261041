@@ -8,6 +8,8 @@ Trang dùng HTML5, CSS3 và JavaScript để giới thiệu **6 kỳ quan thiên
 ex14/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex14-desktop.png
 ├── css/
 │   └── style.css
 ├── images/
@@ -30,6 +32,10 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 ```powershell
 Start-Process .\index.html
 ```
+
+## Ảnh giao diện
+
+![6 Kỳ quan thiên nhiên Việt Nam trên máy tính](assets/ex14-desktop.png)
 
 Trên màn hình máy tính, 6 thẻ kỳ quan hiển thị theo lưới `3 cột × 2 hàng`; trên máy tính bảng (`<= 900px`) chuyển sang 2 cột và trên điện thoại (`<= 600px`) xếp thành 1 cột.
 
