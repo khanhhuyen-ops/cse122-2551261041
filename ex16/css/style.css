@@ -241,7 +241,15 @@ body {
 
 @media (prefers-color-scheme: dark) {
     :root {
-        --page-background: #111827;
+        --page-background: #0f172a;
+        --surface-background: #1e293b;
+        --divider-color: #334155;
+        --input-border: #475569;
+        --text-primary: #f1f5f9;
+        --text-muted: #94a3b8;
+        --text-done: #64748b;
+        --delete-bg: #3b1d24;
+        --delete-text: #fca5a5;
     }
 }
 
