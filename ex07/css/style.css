@@ -125,11 +125,15 @@ body {
 @media (prefers-color-scheme: dark) {
     :root {
         --page-background: #111820;
-        --page-text: #222222;
-        --card-background: #ffffff;
+        --page-text: #f1f5f9;
+        --card-background: #1d2732;
         --accent-color: #C8102E;
         --header-background: #C8102E;
         --subtitle-background: #FBE3E8;
-        --divider-color: #e0e5eb;
+        --divider-color: #334155;
+    }
+
+    .promo-body h2 {
+        color: #f87171;
     }
 }
