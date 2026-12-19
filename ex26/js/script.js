@@ -4,20 +4,18 @@ const confirmation = document.getElementById("registration-success");
 if (form && confirmation) {
     const fullName = form.elements.namedItem("fullName");
     const studentId = form.elements.namedItem("studentId");
-    const email = form.elements.namedItem("email");
     const className = form.elements.namedItem("className");
-    const goal = form.elements.namedItem("goal");
     const requiredControls = Array.from(form.querySelectorAll("[required]"));
 
     /**
      * Kiểm tra một trường bắt buộc và cập nhật lớp .is-valid / .is-invalid.
      */
     function validateControl(control) {
-        if (control.type !== "checkbox" && control.tagName !== "SELECT") {
-            control.value = control.value.trim();
+        if (control.matches('input[type="text"], textarea')) {
+            control.setCustomValidity(control.value.trim() ? "" : "Vui lòng điền thông tin.");
         }
 
-        const isValid = control.checkValidity();
+        const isValid = control.validity.valid;
         control.classList.toggle("is-valid", isValid);
         control.classList.toggle("is-invalid", !isValid);
         control.setAttribute("aria-invalid", String(!isValid));
@@ -44,7 +42,7 @@ if (form && confirmation) {
         }
 
         const selectedSkill = form.querySelector('input[name="favoriteSkill"]:checked')?.value || "HTML5/CSS3";
-        confirmation.textContent = `Đăng ký thành công! ${fullName.value} (${studentId.value}) – lớp ${className.value}, kỹ năng yêu thích: ${selectedSkill}.`;
+        confirmation.textContent = `Đăng ký thành công! ${fullName.value.trim()} (${studentId.value.trim()}) – lớp ${className.value}, kỹ năng yêu thích: ${selectedSkill}.`;
         confirmation.hidden = false;
         confirmation.focus();
     });
@@ -59,11 +57,18 @@ if (form && confirmation) {
         });
     }
 
+    form.addEventListener("change", (event) => {
+        if (event.target.name === "favoriteSkill") {
+            confirmation.hidden = true;
+        }
+    });
+
     form.addEventListener("reset", () => {
         form.classList.remove("was-validated");
         for (const control of requiredControls) {
             control.classList.remove("is-valid", "is-invalid");
             control.removeAttribute("aria-invalid");
+            control.setCustomValidity("");
         }
         confirmation.hidden = true;
         confirmation.textContent = "";

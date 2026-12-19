@@ -37,8 +37,11 @@ body {
 .registration-card .form-control,
 .registration-card .form-select {
     background-color: var(--input-bg);
-    border-color: var(--input-border);
     color: var(--text-color);
+}
+
+.registration-card :is(.form-control, .form-select):not(.is-valid, .is-invalid) {
+    border-color: var(--input-border);
 }
 
 .registration-card .form-control::placeholder {
@@ -61,17 +64,7 @@ body {
     }
 
     .registration-card .form-select {
-        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23e9eef4' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
-    }
-
-    .registration-card .btn-outline-secondary {
-        color: #c7d3df;
-        border-color: #617388;
-    }
-
-    .registration-card .btn-outline-secondary:hover {
-        background-color: #364452;
-        color: #ffffff;
+        --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23e9eef4' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
     }
 }
 
