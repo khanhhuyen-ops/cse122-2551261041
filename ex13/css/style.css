@@ -126,9 +126,13 @@ body {
     :root {
         --page-background: #111820;
         --clock-background: #000000;
-        --greeting-background: #ffffff;
+        --greeting-background: #1e293b;
         --greeting-text: #c62828;
         --card-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .greeting-card {
+        border: 1px solid #334155;
     }
 }
 
