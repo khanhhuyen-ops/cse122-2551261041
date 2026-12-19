@@ -24,13 +24,15 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 Start-Process .\index.html
 ```
 
+Bấm nút của một gói để đưa thẻ tương ứng vào vùng nhìn và đánh dấu thẻ trên trang minh họa.
+
 ## Ảnh giao diện
 
 ![Bảng giá dịch vụ 3 gói Starter, Pro và Team trên máy tính](assets/ex24-desktop.png)
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com
