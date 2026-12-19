@@ -1,6 +1,6 @@
 # Bài 28 – Trình chiếu ảnh Carousel & Tabs (Bootstrap 6)
 
-Trang giới thiệu hành trình du lịch sử dụng **Bootstrap 6.0.0-alpha.2** (CSS & ES Module JS bundle qua jsDelivr), kết hợp **Carousel** (`#trinh`, `carousel-overlay`, `data-bs-autoplay="true"`) với 3 slide điểm đến (**Vịnh Hạ Long**, **Hang Sơn Đoòng**, **Thác Bản Giốc**) và thanh **Nav Pills / Tab Content** 3 tab (**Giới thiệu**, **Lịch trình**, **Chi phí**).
+Trang giới thiệu hành trình du lịch sử dụng **Bootstrap 6.0.0-alpha.2** (CSS & ES Module JS bundle qua jsDelivr), kết hợp **Carousel** (`#trinh`, `carousel-overlay`) với 3 slide điểm đến (**Vịnh Hạ Long**, **Hang Sơn Đoòng**, **Thác Bản Giốc**) và thanh **Nav Pills / Tab Content** 3 tab (**Giới thiệu**, **Lịch trình**, **Chi phí**).
 
 ## Cấu trúc thư mục
 
@@ -30,13 +30,15 @@ Start-Process .\index.html
 
 Trang cần kết nối Internet để tải CSS và JS module của Bootstrap 6.0.0-alpha.2 từ jsDelivr.
 
+Dùng nút **Trước**, **Tiếp** hoặc các nút chỉ mục để chọn ảnh.
+
 ## Ảnh giao diện
 
 ![Trình chiếu ảnh Carousel và Tabs bằng Bootstrap 6 trên máy tính](assets/ex28-desktop.png)
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com
