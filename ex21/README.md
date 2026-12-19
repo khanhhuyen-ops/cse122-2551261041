@@ -29,13 +29,15 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 Start-Process .\index.html
 ```
 
+Ba liên kết JavaScript, đối tượng và CSS mở lần lượt các bài máy tính, lịch tờ và thư viện ảnh trong cùng repository.
+
 ## Ảnh giao diện
 
 ![Bố cục cổng thông tin 4 vùng bằng CSS Grid Areas trên máy tính](assets/ex21-desktop.png)
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com
