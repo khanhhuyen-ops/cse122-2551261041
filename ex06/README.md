@@ -36,3 +36,11 @@ Start-Process .\index.html
 ### Điện thoại ở chế độ tối
 
 ![Các món ngon Hà Nội trên điện thoại ở chế độ tối](assets/ex06-mobile-dark.png)
+
+## Tác giả & Liên hệ
+
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
+- **Mã sinh viên:** `2551261041`
+- **Học phần:** CSE122 – Công nghệ Web
+- **Email:** vukhanhhuyen849@gmail.com
+- **GitHub:** https://github.com/khanhhuyen-ops/cse122-2551261041
