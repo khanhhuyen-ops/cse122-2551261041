@@ -1,0 +1,41 @@
+.container {
+    max-width: 900px;
+}
+
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}
+
+.carousel-item .position-absolute {
+    min-width: 240px;
+    max-width: calc(100% - 32px);
+}
+
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 240px;
+    }
+
+    .carousel-item .position-absolute {
+        min-width: 0;
+        width: calc(100% - 32px);
+    }
+
+    .carousel-item .position-absolute h5 {
+        font-size: 1rem;
+    }
+
+    .carousel-item .position-absolute p {
+        font-size: 0.875rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel,
+    .carousel-inner,
+    .tab-pane {
+        scroll-behavior: auto;
+        transition: none;
+    }
+}
