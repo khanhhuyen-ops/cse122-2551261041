@@ -18,7 +18,7 @@ if (form && statusMessage) {
             return;
         }
 
-        statusMessage.textContent = `Cảm ơn ${fullnameInput.value}! Yêu cầu liên hệ của bạn đã được ghi nhận, chúng tôi sẽ phản hồi qua ${emailInput.value} trong 24 giờ.`;
+        statusMessage.textContent = `Cảm ơn ${fullnameInput.value}! Thông tin liên hệ trong biểu mẫu minh họa đã được kiểm tra hợp lệ.`;
         statusMessage.hidden = false;
     });
 

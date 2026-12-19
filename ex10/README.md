@@ -1,6 +1,6 @@
 # Bài 10 – Biểu mẫu liên hệ khách hàng
 
-Trang dùng HTML5, CSS3 và JavaScript để hiển thị biểu mẫu liên hệ khách hàng. Các ô ngắn xếp thành hai cột trên máy tính và một cột trên màn hình hẹp. Biểu mẫu có đầy đủ thuộc tính `name`/`value`, kiểm tra hợp lệ bằng HTML5, hiển thị thông báo xác nhận khi gửi thành công và giữ màu nhấn `#0f766e` ở cả chế độ sáng/tối.
+Trang dùng HTML5, CSS3 và JavaScript để hiển thị biểu mẫu liên hệ khách hàng. Các ô ngắn xếp thành hai cột trên máy tính và một cột trên màn hình hẹp. Khi bấm **Gửi liên hệ**, trình duyệt kiểm tra dữ liệu và hiển thị thông báo ngay tại trang minh họa. Cả hai chế độ sáng và tối dùng màu nhấn `#0f766e`.
 
 ## Cấu trúc thư mục
 
@@ -41,7 +41,7 @@ Nút **Gửi liên hệ** kiểm tra tính hợp lệ của dữ liệu và hi�
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com
