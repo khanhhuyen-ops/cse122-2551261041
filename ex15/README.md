@@ -16,7 +16,7 @@ ex15/
     └── script.js
 ```
 
-`index.html` định nghĩa vỏ máy tính, màn hình hiển thị 2 dòng (`.expression` và `.result`) cùng bàn phím 4×5; `css/style.css` thiết lập đúng bảng màu đặc tả (`#111827`, `#022c22`, `#4ade80`, `#25313f`, `#0d6efd`, `#dc2626`, `#16a34a`), lưới `repeat(4, 1fr)`, trạng thái focus/hover và bố cục đáp ứng; `js/script.js` cài đặt bộ phân tích biểu thức đệ quy an toàn (hỗ trợ `+`, `−`, `×`, `÷`, `%`, dấu ngoặc `()`, số âm, xử lý lỗi chia 0) và lắng nghe sự kiện bấm nút cũng như bàn phím vật lý.
+`index.html` định nghĩa vỏ máy tính, màn hình `.man-hinh` gồm hai dòng `.phep-tinh` và `.ket-qua` cùng bàn phím 4×5; `css/style.css` thiết lập đúng bảng màu đặc tả (`#111827`, `#022c22`, `#4ade80`, `#25313f`, `#0d6efd`, `#dc2626`, `#16a34a`), lưới `repeat(4, 1fr)`, trạng thái focus/hover và bố cục đáp ứng; `js/script.js` cài đặt bộ phân tích biểu thức đệ quy an toàn (hỗ trợ `+`, `−`, `×`, `÷`, `%`, dấu ngoặc `()`, số âm, xử lý lỗi chia 0) và lắng nghe sự kiện bấm nút cũng như bàn phím vật lý.
 
 ## Cách chạy
 
@@ -28,7 +28,7 @@ Start-Process .\index.html
 
 Bạn có thể bấm trực tiếp trên bàn phím ảo hoặc nhập từ bàn phím vật lý:
 - Số `0–9`, dấu thập phân `.`, dấu ngoặc `(` / `)`
-- Toán tử `+`, `-`, `*`, `/`, `%`
+- Toán tử `+`, `-`, `*`, `/` và `%` (chia lấy dư)
 - `Enter` hoặc `=` để tính kết quả
 - `Backspace` để xóa từng ký tự, `Esc` hoặc `C` để xóa sạch màn hình
 
@@ -38,7 +38,7 @@ Bạn có thể bấm trực tiếp trên bàn phím ảo hoặc nhập từ bà
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com

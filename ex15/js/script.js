@@ -9,37 +9,21 @@ function tokenizeExpression(rawExpression) {
         .replace(/\s+/g, "");
 
     const tokens = [];
+    const numberPattern = /(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?/y;
     let index = 0;
 
     while (index < normalized.length) {
         const ch = normalized[index];
 
         if ((ch >= "0" && ch <= "9") || ch === ".") {
-            let numberStr = "";
-            let dotCount = 0;
-
-            while (index < normalized.length) {
-                const c = normalized[index];
-                if (c >= "0" && c <= "9") {
-                    numberStr += c;
-                    index += 1;
-                } else if (c === ".") {
-                    dotCount += 1;
-                    if (dotCount > 1) {
-                        throw new Error("Lỗi biểu thức");
-                    }
-                    numberStr += c;
-                    index += 1;
-                } else {
-                    break;
-                }
-            }
-
-            if (numberStr === ".") {
+            numberPattern.lastIndex = index;
+            const number = numberPattern.exec(normalized);
+            if (!number) {
                 throw new Error("Lỗi biểu thức");
             }
 
-            tokens.push({ type: "number", value: parseFloat(numberStr) });
+            tokens.push({ type: "number", value: Number(number[0]) });
+            index = numberPattern.lastIndex;
             continue;
         }
 
@@ -176,7 +160,9 @@ let hasError = false;
  * Định dạng biểu thức có khoảng trắng thoáng quanh toán tử hai ngôi.
  */
 function formatExpressionForDisplay(expr) {
-    return expr.replace(/([+−×÷%])/g, " $1 ").replace(/\s+/g, " ").trim();
+    return expr.replace(/e[+−]\d+|[+−×÷%]/g, (part) =>
+        part.startsWith("e") ? part : ` ${part} `
+    ).replace(/\s+/g, " ").trim();
 }
 
 function renderDisplay() {
@@ -257,9 +243,18 @@ function appendOperator(op) {
     }
 
     const lastChar = currentExpression.slice(-1);
-    if (OPERATORS.has(lastChar)) {
+    const previousChar = currentExpression.slice(-2, -1);
+    const endsWithUnaryMinus = lastChar === "−" &&
+        (!previousChar || previousChar === "(" || OPERATORS.has(previousChar));
+
+    if (endsWithUnaryMinus) {
+        return;
+    }
+    if (op === "−" && (OPERATORS.has(lastChar) || lastChar === "(")) {
+        currentExpression += op;
+    } else if (OPERATORS.has(lastChar)) {
         currentExpression = currentExpression.slice(0, -1) + op;
-    } else if (lastChar === "(" && op !== "−") {
+    } else if (lastChar === "(") {
         return;
     } else {
         currentExpression += op;
@@ -358,6 +353,10 @@ if (keypadElement) {
 }
 
 document.addEventListener("keydown", (event) => {
+    if (event.ctrlKey || event.metaKey || event.altKey || event.isComposing) {
+        return;
+    }
+
     const { key } = event;
 
     if (key >= "0" && key <= "9") {
@@ -378,6 +377,10 @@ document.addEventListener("keydown", (event) => {
     } else if (key === "(" || key === ")") {
         appendExplicitParenthesis(key);
     } else if (key === "Enter" || key === "=") {
+        if (key === "Enter" && event.target instanceof HTMLButtonElement &&
+            event.target.matches("#keypad button:focus-visible")) {
+            return;
+        }
         event.preventDefault();
         calculateResult();
     } else if (key === "Backspace") {
