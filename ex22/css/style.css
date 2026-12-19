@@ -94,3 +94,66 @@ body {
     font-size: 13px;
     opacity: 0.8;
 }
+
+/* Nút gạt hình viên thuốc 64px x 32px */
+.theme-switch {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    padding: 3px;
+    border: 0;
+    border-radius: 999px;
+    background-color: #cbd5e1;
+    cursor: pointer;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.switch-knob {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    transform: translateX(0);
+    transition: transform 0.3s ease;
+}
+
+body.toi .theme-switch {
+    background-color: var(--nhan);
+}
+
+body.toi .switch-knob {
+    transform: translateX(32px);
+}
+
+.theme-switch:focus-visible {
+    outline: 2px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+@media (max-width: 540px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .top-bar h1 {
+        font-size: 20px;
+    }
+
+    .info-card {
+        padding: 14px 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .info-card,
+    .info-card h2,
+    .theme-switch,
+    .switch-knob {
+        transition: none;
+    }
+}
