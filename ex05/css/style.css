@@ -28,24 +28,24 @@ h1 {
     margin: 0 0 22px;
 }
 
-.bo-cuc-2-cot {
+.company-layout {
     display: grid;
     grid-template-columns: 220px minmax(0, 1fr);
     gap: 24px;
     align-items: center;
 }
 
-.cot-trai img {
+.company-photo {
     display: block;
     width: 100%;
     height: auto;
 }
 
-.cot-phai {
+.company-details {
     text-align: justify;
 }
 
-.nhan-muc {
+.section-label {
     display: inline-block;
     background-color: var(--label-background);
     font-weight: bold;
@@ -54,19 +54,20 @@ h1 {
     margin: 0;
 }
 
-.ds-vuong {
+.square-list {
     list-style-type: square;
     line-height: 1.9;
     padding-left: 22px;
 }
 
-.ds-tron {
+.circle-list {
     list-style-type: circle;
     line-height: 1.9;
     padding-left: 22px;
 }
 
-.ban-quyen {
+.copyright {
+    margin-block: 1em;
     color: var(--copyright-color);
     text-decoration: underline;
     text-align: center;
@@ -78,17 +79,17 @@ h1 {
         padding-inline: 16px;
     }
 
-    .bo-cuc-2-cot {
+    .company-layout {
         grid-template-columns: 1fr;
         gap: 16px;
     }
 
-    .cot-trai img {
+    .company-photo {
         width: min(100%, 200px);
         margin-inline: auto;
     }
 
-    .cot-phai {
+    .company-details {
         text-align: start;
     }
 }
