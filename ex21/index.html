@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 21 - Hệ thống bài tập Lập trình Web xây dựng bố cục cổng thông tin 4 vùng với CSS Grid Areas.">
+    <title>Bài 21 - Hệ thống bài tập Lập trình Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+
+    <div class="portal-layout">
+        <header class="portal-banner">
+            <img
+                class="banner-logo"
+                src="images/LogoTT.gif"
+                alt="Logo Trung Tâm Tin học"
+                width="48"
+                height="48"
+                decoding="async"
+            >
+            <h1>Hệ thống bài tập Lập trình Web</h1>
+        </header>
+
+        <nav class="portal-menu" aria-label="Danh mục bài tập">
+            <ul class="menu-list">
+                <li><a class="menu-link is-active" href="#html-basics" aria-current="page">Ngôn ngữ HTML</a></li>
+                <li><a class="menu-link" href="#html-basics">Ngôn ngữ JavaScript</a></li>
+                <li><a class="menu-link" href="#html-basics">Các đối tượng trong JavaScript</a></li>
+                <li><a class="menu-link" href="#html-basics">CSS và bố cục hiện đại</a></li>
+            </ul>
+        </nav>
+
+        <main class="portal-main" id="main-content">
+            <section class="exercise-section" id="html-basics" aria-labelledby="exercise-heading">
+                <h2 class="section-title" id="exercise-heading">Bài tập HTML cơ bản</h2>
+
+                <ul class="topic-bar" aria-label="Các chủ đề bài tập">
+                    <li>Đảo chuỗi</li>
+                    <li>Phân tích chuỗi</li>
+                    <li>Tìm và thay thế</li>
+                </ul>
+
+                <article class="exercise-box">
+                    <p class="exercise-prompt">Thiết kế trang web có nội dung như sau:</p>
+                    <div class="exercise-sample">
+                        <p>Trung Tâm Tin học – ĐH KHTN</p>
+                        <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <aside class="portal-ads" aria-label="Quảng cáo">
+            <img
+                class="ad-banner"
+                src="images/Qcao01.gif"
+                alt="Quảng cáo 1 - Khóa học HTML5 và CSS3"
+                width="180"
+                height="110"
+                decoding="async"
+            >
+            <img
+                class="ad-banner"
+                src="images/Qcao02.gif"
+                alt="Quảng cáo 2 - Lập trình JavaScript ES6+"
+                width="180"
+                height="110"
+                decoding="async"
+            >
+        </aside>
+    </div>
+</body>
+</html>
