@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 28 - Trang giới thiệu hành trình du lịch kết hợp Carousel (scroll-snap) và Nav Pills / Tabs bằng Bootstrap 6.0.0-alpha.2.">
+    <title>Bài 28 - Trình chiếu ảnh Carousel & Tabs</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1">
+    <main class="container py-7">
+        <h1 class="text-center fg-primary fw-bold mb-7">Khám phá điểm đến</h1>
+
+        <section aria-label="Trình chiếu ảnh điểm đến">
+            <div
+                id="trinh"
+                class="carousel carousel-overlay slide rounded overflow-hidden shadow"
+                data-bs-autoplay="true"
+            >
+                <div class="carousel-inner">
+                    <div class="carousel-item position-relative active">
+                        <img
+                            class="d-block w-100"
+                            src="images/1-vinh-ha-long.jpg"
+                            alt="Toàn cảnh Vịnh Hạ Long"
+                            width="700"
+                            height="367"
+                            decoding="async"
+                        >
+                        <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                            <h5 class="mb-1">Vịnh Hạ Long</h5>
+                            <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item position-relative">
+                        <img
+                            class="d-block w-100"
+                            src="images/2-son-doong.jpg"
+                            alt="Khung cảnh bên trong Hang Sơn Đoòng"
+                            width="1280"
+                            height="853"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                            <h5 class="mb-1">Hang Sơn Đoòng</h5>
+                            <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item position-relative">
+                        <img
+                            class="d-block w-100"
+                            src="images/3-thac-ban-gioc.jpg"
+                            alt="Thác Bản Giốc giữa núi rừng Cao Bằng"
+                            width="870"
+                            height="580"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+                            <h5 class="mb-1">Thác Bản Giốc</h5>
+                            <p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-overlay-controls">
+                    <button
+                        class="btn-icon btn-subtle theme-secondary"
+                        type="button"
+                        data-bs-target="#trinh"
+                        data-bs-slide="prev"
+                    >
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                        <span class="visually-hidden">Trước</span>
+                    </button>
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#trinh" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#trinh" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#trinh" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+
+                    <button
+                        class="btn-icon btn-subtle theme-secondary"
+                        type="button"
+                        data-bs-target="#trinh"
+                        data-bs-slide="next"
+                    >
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                        <span class="visually-hidden">Tiếp</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
