@@ -165,3 +165,62 @@ body {
 .plan-btn-primary:hover {
     background-color: var(--accent-indigo-hover);
 }
+
+.plan-btn:focus-visible {
+    outline: 2px solid var(--accent-indigo);
+    outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .pricing-header {
+        margin-bottom: 24px;
+    }
+
+    .pricing-header h1 {
+        font-size: 24px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .plan.hot,
+    .plan.hot:hover,
+    .plan:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #0f172a;
+        --card-background: #1e293b;
+        --card-border: #334155;
+        --text-primary: #f1f5f9;
+        --text-muted: #94a3b8;
+        --badge-bg: #2e2a5e;
+        --badge-text: #a5b4fc;
+        --btn-secondary-bg: #334155;
+        --btn-secondary-hover: #475569;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .plan-btn {
+        transition: none;
+    }
+
+    .plan:hover {
+        transform: none;
+    }
+
+    .plan.hot:hover {
+        transform: translateY(-10px);
+    }
+}
