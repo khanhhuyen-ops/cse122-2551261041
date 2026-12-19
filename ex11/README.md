@@ -8,6 +8,8 @@ Trang hiển thị bộ sưu tập 6 danh thắng tiêu biểu của Việt Nam 
 ex11/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex11-desktop.png
 ├── css/
 │   └── style.css
 └── images/
@@ -28,6 +30,10 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 ```powershell
 Start-Process .\index.html
 ```
+
+## Ảnh giao diện
+
+![Thư viện ảnh Việt Nam trên máy tính](assets/ex11-desktop.png)
 
 ## Nguồn ảnh
 
