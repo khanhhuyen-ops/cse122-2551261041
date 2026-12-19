@@ -8,6 +8,8 @@ Trang dùng HTML5, CSS3 và JavaScript để mô phỏng tờ lịch bloc truy�
 ex12/
 ├── README.md
 ├── index.html
+├── assets/
+│   └── ex12-desktop.png
 ├── css/
 │   └── style.css
 ├── images/
@@ -25,6 +27,10 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 ```powershell
 Start-Process .\index.html
 ```
+
+## Ảnh giao diện
+
+![Ứng dụng In lịch tờ theo Ngày – Tháng – Năm trên máy tính](assets/ex12-desktop.png)
 
 Khi mở trang, ứng dụng tự động hiển thị ngày hiện tại và lời chào phù hợp theo giờ hệ thống (`Chào buổi sáng!`, `Chào buổi chiều!`, hoặc `Chào buổi tối!`). Nhập **Ngày**, **Tháng**, **Năm** và nhấn **In lịch** để cập nhật tờ lịch ngay trên trang; nếu ngày không tồn tại (ví dụ `29/02/2025` hoặc `31/02/2026`), hệ thống sẽ hiển thị thông báo lỗi mà không làm hỏng tờ lịch hiện tại.
 
