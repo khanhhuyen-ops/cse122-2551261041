@@ -1,6 +1,6 @@
 # Bài 01 – Trang thơ Bốn Mùa
 
-Trang web tĩnh bằng HTML và CSS trình bày ba khổ thơ *Bốn Mùa*. Khung thơ co theo chiều rộng màn hình, tối đa 640 px. Bảng màu tự chuyển giữa sáng và tối theo cài đặt hệ thống.
+Trang web tĩnh bằng HTML và CSS trình bày ba khổ thơ *Bốn Mùa*. Khung thơ co theo chiều rộng màn hình, tối đa 640 px. Nền trang đổi theo cài đặt sáng hoặc tối của hệ thống. Khung thơ dùng bảng màu của đề bài.
 
 ## Cấu trúc thư mục
 
@@ -44,3 +44,11 @@ feat: tao cau truc ex01
 style: can giua khung tho
 docs: them README huong dan
 ```
+
+## Tác giả & Liên hệ
+
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
+- **Mã sinh viên:** `2551261041`
+- **Học phần:** CSE122 – Công nghệ Web
+- **Email:** vukhanhhuyen849@gmail.com
+- **GitHub:** https://github.com/khanhhuyen-ops/cse122-2551261041

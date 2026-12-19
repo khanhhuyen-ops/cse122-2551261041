@@ -76,10 +76,5 @@ body {
 @media (prefers-color-scheme: dark) {
   :root {
     --page-background: #17171b;
-    --poem-background: #282520;
-    --poem-border: #80776a;
-    --heading-background: #462a35;
-    --verse-color: #a9c7ff;
-    --accent-color: #ffafb9;
   }
 }
