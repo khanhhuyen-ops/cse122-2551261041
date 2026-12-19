@@ -22,9 +22,11 @@ ex20/
 
 ## 13 hiệu ứng hỗ trợ
 
-`Gray` (`grayscale(1)`, mặc định) · `Xray` · `Invert` · `FlipH` (`scaleX(-1)`) · `FlipV` (`scaleY(-1)`) · `Glow` · `Shadow` · `Bold Shadow` · `DropShadow` · `Blur` · `Wave` (`url(#song)`) · `Mask` · `Alpha`.
+`Gray` (`grayscale(1)`, mặc định) · `Xray` · `Invert` · `Flip H` (`scaleX(-1)`) · `Flip V` (`scaleY(-1)`) · `Glow` · `Shadow` · `Bold Shadow` · `DropShadow` · `Blur` · `Wave` (`url(#song)`) · `Mask` (mặt nạ chuyển trong suốt về phía rìa ảnh) · `Alpha`.
 
 ## Cách chạy
+
+Dùng trình duyệt hỗ trợ CSS Filter, SVG Filter và CSS Masking, chẳng hạn Microsoft Edge.
 
 Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở PowerShell tại thư mục `ex20` và chạy lệnh sau:
 
@@ -38,7 +40,7 @@ Start-Process .\index.html
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com

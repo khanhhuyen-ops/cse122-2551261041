@@ -71,6 +71,10 @@ body {
     max-width: 100%;
     height: auto;
     border-radius: 8px;
+    filter: grayscale(var(--effect-gray, 0)) invert(var(--effect-invert, 0))
+        blur(var(--effect-blur, 0px)) brightness(var(--effect-brightness, 1))
+        drop-shadow(var(--effect-shadow, 0 0 0 transparent));
+    opacity: var(--effect-opacity, 1);
     transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
 }
 
@@ -135,15 +139,16 @@ body {
 
 /* 13 hiệu ứng CSS3 Filter, Transform & SVG Filter */
 .effect-gray {
-    filter: grayscale(1);
+    --effect-gray: 1;
 }
 
 .effect-xray {
-    filter: grayscale(1) invert(1);
+    --effect-gray: 1;
+    --effect-invert: 1;
 }
 
 .effect-invert {
-    filter: invert(1);
+    --effect-invert: 1;
 }
 
 .effect-fliph {
@@ -155,23 +160,24 @@ body {
 }
 
 .effect-glow {
-    filter: drop-shadow(0 0 14px #facc15) brightness(1.12);
+    --effect-shadow: 0 0 14px #facc15;
+    --effect-brightness: 1.12;
 }
 
 .effect-shadow {
-    filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.75));
+    --effect-shadow: 6px 6px 6px rgba(0, 0, 0, 0.75);
 }
 
 .effect-bold-shadow {
-    filter: drop-shadow(10px 10px 2px rgba(0, 0, 0, 0.95));
+    --effect-shadow: 10px 10px 2px rgba(0, 0, 0, 0.95);
 }
 
 .effect-drop-shadow {
-    filter: drop-shadow(8px 12px 10px rgba(13, 110, 253, 0.65));
+    --effect-shadow: 8px 12px 10px rgba(13, 110, 253, 0.65);
 }
 
 .effect-blur {
-    filter: blur(4px);
+    --effect-blur: 4px;
 }
 
 .effect-wave {
@@ -179,11 +185,11 @@ body {
 }
 
 .effect-mask {
-    filter: brightness(0) saturate(100%) invert(24%) sepia(95%) saturate(3800%) hue-rotate(340deg) brightness(95%);
+    mask-image: radial-gradient(ellipse closest-side, black 68%, transparent 100%);
 }
 
 .effect-alpha {
-    filter: opacity(0.45);
+    --effect-opacity: 0.45;
 }
 
 @media (max-width: 540px) {
