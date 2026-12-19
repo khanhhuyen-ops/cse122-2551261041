@@ -10,3 +10,30 @@
 .badge {
     border-radius: 999px;
 }
+
+.sidebar .nav-link:not(.active):hover {
+    opacity: 0.9;
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+}
+
+.sidebar .nav-link:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .sidebar .nav-item {
+        flex: 1 1 auto;
+    }
+}
