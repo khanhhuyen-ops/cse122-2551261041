@@ -37,7 +37,8 @@ function applyTheme(isDark) {
 
 // Khởi tạo theo trạng thái đã lưu (mặc định là chế độ TỐI theo giao diện mục tiêu).
 const savedTheme = readSavedTheme();
-const initialDark = savedTheme ? savedTheme === "dark" : document.body.classList.contains("toi");
+const initialDark = savedTheme === "dark" ||
+    (savedTheme !== "light" && document.body.classList.contains("toi"));
 applyTheme(initialDark);
 
 if (themeSwitch) {

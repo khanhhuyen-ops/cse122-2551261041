@@ -1,4 +1,5 @@
 :root {
+    color-scheme: light;
     --nen: #ffffff;
     --chu: #0f172a;
     --the: #f1f5f9;
@@ -7,6 +8,7 @@
 }
 
 body.toi {
+    color-scheme: dark;
     --nen: #0f172a;
     --chu: #e2e8f0;
     --the: #1e293b;
@@ -39,14 +41,14 @@ body {
     gap: 18px;
 }
 
-.top-bar {
+.thanh-dau {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 16px;
 }
 
-.top-bar h1 {
+.thanh-dau h1 {
     margin: 0;
     font-size: 24px;
     font-weight: 700;
@@ -96,7 +98,7 @@ body {
 }
 
 /* Nút gạt hình viên thuốc 64px x 32px */
-.theme-switch {
+.cong-gat {
     position: relative;
     width: 64px;
     height: 32px;
@@ -121,7 +123,7 @@ body {
     transition: transform 0.3s ease;
 }
 
-body.toi .theme-switch {
+body.toi .cong-gat {
     background-color: var(--nhan);
 }
 
@@ -129,7 +131,7 @@ body.toi .switch-knob {
     transform: translateX(32px);
 }
 
-.theme-switch:focus-visible {
+.cong-gat:focus-visible {
     outline: 2px solid var(--nhan);
     outline-offset: 3px;
 }
@@ -139,7 +141,7 @@ body.toi .switch-knob {
         padding: 20px 12px;
     }
 
-    .top-bar h1 {
+    .thanh-dau h1 {
         font-size: 20px;
     }
 
@@ -152,7 +154,7 @@ body.toi .switch-knob {
     body,
     .info-card,
     .info-card h2,
-    .theme-switch,
+    .cong-gat,
     .switch-knob {
         transition: none;
     }

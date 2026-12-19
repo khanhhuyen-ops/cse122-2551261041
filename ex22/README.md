@@ -1,6 +1,6 @@
 # Bài 22 – Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
 
-Trang dùng HTML5, CSS3 và JavaScript để minh họa kỹ thuật **Dark / Light Theme** hiện đại. Toàn bộ bảng màu được khai báo bằng CSS Custom Properties trong `:root` (chế độ Sáng) và ghi đè trong `body.toi` (chế độ Tối), kết hợp nút gạt hình viên thuốc `64px × 32px` chuyển đổi mượt mà bằng `transition` và lưu tùy chọn vào `localStorage`.
+Trang dùng HTML5, CSS3 và JavaScript để minh họa kỹ thuật **Dark / Light Theme** hiện đại. Toàn bộ bảng màu được khai báo bằng CSS Custom Properties trong `:root` (chế độ Sáng) và ghi đè trong `body.toi` (chế độ Tối). Nút gạt `.cong-gat` kích thước `64px × 32px` nằm trên thanh `.thanh-dau`. Giao diện chuyển màu bằng `transition` và lưu tùy chọn vào `localStorage`.
 
 ## Cấu trúc thư mục
 
@@ -34,7 +34,7 @@ Bấm vào nút gạt ở góc trên bên phải để chuyển qua lại giữa
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com
