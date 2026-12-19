@@ -188,3 +188,71 @@ body {
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
+
+.menu-link:focus-visible {
+    outline: 2px solid #fde047;
+    outline-offset: -2px;
+}
+
+/* Gộp về 1 cột trên thiết bị di động */
+@media (max-width: 768px) {
+    .portal-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .portal-banner h1 {
+        font-size: 18px;
+    }
+
+    .portal-menu {
+        padding: 0;
+    }
+
+    .menu-list {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .menu-list li {
+        flex: 1 1 50%;
+        border-right: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .portal-main {
+        padding: 18px 16px;
+    }
+
+    .portal-ads {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        border-left: 0;
+        border-top: 1px solid var(--box-border);
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --surface-background: #14181f;
+        --box-background: #1c222d;
+        --box-border: #334155;
+        --text-color: #f1f5f9;
+        --ads-background: #11161d;
+    }
+
+    .section-title {
+        color: #f87171;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-link {
+        transition: none;
+    }
+}
