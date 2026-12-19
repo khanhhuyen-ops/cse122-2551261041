@@ -38,13 +38,13 @@ Start-Process .\index.html
 ## Nguồn ảnh
 
 - `1-vinh-ha-long.jpg`, `3-thac-ban-gioc.jpg`, `4-fansipan.jpg`: Tài nguyên ảnh danh thắng trong kho bài tập CSE122.
-- `2-son-doong.jpg`: Wikimedia Commons (`File:Son_Doong_Cave_DB_(1).jpg`) – Dave Bunnell (CC BY-SA 4.0).
-- `5-mekong.jpg`: Wikimedia Commons (`File:CanThoFloatingMarket.jpg`) – Doron (CC BY-SA 3.0).
-- `6-phong-nha.jpg`: Wikimedia Commons (`File:Phong_Nha-Ke_Bang_cave3.jpg`) – Tycho / shansov.net (CC BY-SA 3.0).
+- `2-son-doong.jpg` của Dave Bunnell. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_DB_%281%29.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- `5-mekong.jpg` của Doron. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CanThoFloatingMarket.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- `6-phong-nha.jpg` của Tycho / shansov.net. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com

@@ -76,8 +76,27 @@ body {
 .gallery-caption {
     padding: 12px 14px;
     font-size: 0.875rem;
-    color: var(--text-primary);
+    color: var(--text-muted);
     text-align: left;
+}
+
+.gallery-credits {
+    margin-top: 24px;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.gallery-credits p {
+    margin-block: 0 4px;
+}
+
+.gallery-credits ul {
+    margin: 0;
+    padding-inline-start: 20px;
+}
+
+.gallery-credits a {
+    color: var(--text-primary);
 }
 
 @media (max-width: 768px) {
