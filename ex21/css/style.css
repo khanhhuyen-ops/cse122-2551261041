@@ -1,0 +1,190 @@
+:root {
+    color-scheme: light dark;
+    --brand-red: #C62828;
+    --brand-red-dark: #8E0000;
+    --surface-background: #ffffff;
+    --box-background: #ffffff;
+    --box-border: #e5e7eb;
+    --text-color: #1f2937;
+    --topic-bg: #FDE68A;
+    --topic-text: #451a03;
+    --ads-background: #fafafa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--surface-background);
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 8px;
+    z-index: 100;
+    padding: 8px 14px;
+    background-color: #ffffff;
+    color: var(--brand-red);
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.skip-link:focus {
+    left: 12px;
+    outline: 2px solid #fde047;
+}
+
+/* Bản đồ 4 vùng bằng CSS Grid Areas thay thế <frameset> */
+.portal-layout {
+    display: grid;
+    min-height: 100vh;
+    min-height: 100dvh;
+    grid-template-columns: 200px minmax(0, 1fr) 210px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+}
+
+/* 1. Vùng Banner */
+.portal-banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 20px;
+    background-color: var(--brand-red);
+    background-image: url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+.banner-logo {
+    display: block;
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.portal-banner h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+/* 2. Vùng Menu dọc bên trái */
+.portal-menu {
+    grid-area: menu;
+    background: linear-gradient(180deg, var(--brand-red) 0%, var(--brand-red-dark) 100%);
+    padding: 12px 0;
+}
+
+.menu-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-list li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.menu-link {
+    display: block;
+    padding: 11px 16px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 500;
+    transition: background-color 0.15s ease;
+}
+
+.menu-link:hover,
+.menu-link.is-active {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* 3. Vùng Nội dung chính */
+.portal-main {
+    grid-area: main;
+    padding: 22px 24px;
+    background-color: var(--surface-background);
+    min-width: 0;
+}
+
+.section-title {
+    margin: 0 0 14px;
+    color: var(--brand-red);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.topic-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin: 0 0 16px;
+    padding: 10px 18px;
+    list-style: disc inside;
+    background-color: var(--topic-bg);
+    color: var(--topic-text);
+    border-radius: 6px;
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.exercise-box {
+    padding: 20px 22px;
+    background-color: var(--box-background);
+    border: 1px solid var(--box-border);
+    border-radius: 8px;
+}
+
+.exercise-prompt {
+    margin: 0 0 18px;
+}
+
+.exercise-sample {
+    text-align: center;
+    padding-block: 8px;
+}
+
+.exercise-sample p {
+    margin: 0 0 4px;
+}
+
+.exercise-sample p:first-child {
+    font-weight: 700;
+}
+
+/* 4. Vùng Quảng cáo bên phải */
+.portal-ads {
+    grid-area: qc;
+    padding: 16px 14px;
+    background-color: var(--ads-background);
+    border-left: 1px solid var(--box-border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.ad-banner {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
