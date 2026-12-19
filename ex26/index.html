@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 26 - Biểu mẫu đăng ký tham gia CLB Lập trình Web xây dựng bằng Bootstrap 5.3 và JavaScript validation.">
     <title>Bài 26 - Đăng ký tham gia CLB Lập trình Web</title>
     <link
         rel="stylesheet"
@@ -13,7 +14,7 @@
 <body>
     <main class="container registration-page">
         <section class="card registration-card mx-auto shadow-sm" aria-labelledby="registration-title">
-            <h1 class="card-header bg-success text-white fw-semibold text-center mb-0" id="registration-title">
+            <h1 class="card-header bg-success text-white fw-bold fs-5 text-center mb-0" id="registration-title">
                 Đăng ký tham gia CLB Lập trình Web
             </h1>
 
@@ -41,7 +42,7 @@
                             type="text"
                             id="student-id"
                             name="studentId"
-                            placeholder="22xxxxxx"
+                            placeholder="2251172001"
                             aria-describedby="student-id-feedback"
                             required
                         >
@@ -64,40 +65,6 @@
                     </div>
 
                     <div class="col-md-6">
-                        <label class="form-label" for="phone">Số điện thoại</label>
-                        <input
-                            class="form-control"
-                            type="tel"
-                            id="phone"
-                            name="phone"
-                            placeholder="09xxxxxxxx"
-                            autocomplete="tel"
-                            aria-describedby="phone-feedback"
-                            required
-                        >
-                        <div class="invalid-feedback" id="phone-feedback">Vui lòng nhập số điện thoại.</div>
-                    </div>
-
-                    <fieldset class="col-12">
-                        <legend class="form-label fs-6">Trình độ</legend>
-
-                        <div class="d-flex flex-wrap gap-3">
-                            <div class="form-check">
-                                <input class="form-check-input" type="radio" id="level-basic" name="level" value="basic" checked>
-                                <label class="form-check-label" for="level-basic">Cơ bản</label>
-                            </div>
-                            <div class="form-check">
-                                <input class="form-check-input" type="radio" id="level-intermediate" name="level" value="intermediate">
-                                <label class="form-check-label" for="level-intermediate">Khá</label>
-                            </div>
-                            <div class="form-check">
-                                <input class="form-check-input" type="radio" id="level-advanced" name="level" value="advanced">
-                                <label class="form-check-label" for="level-advanced">Tốt</label>
-                            </div>
-                        </div>
-                    </fieldset>
-
-                    <div class="col-12">
                         <label class="form-label" for="class-name">Chọn lớp</label>
                         <select class="form-select" id="class-name" name="className" aria-describedby="class-feedback" required>
                             <option value="67CNTT1" selected>67CNTT1</option>
@@ -109,6 +76,37 @@
                         <div class="invalid-feedback" id="class-feedback">Vui lòng chọn lớp.</div>
                     </div>
 
+                    <fieldset class="col-12">
+                        <legend class="form-label fs-6 mb-2">Kỹ năng yêu thích</legend>
+
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="skill-html-css" name="favoriteSkill" value="HTML5/CSS3" checked>
+                            <label class="form-check-label" for="skill-html-css">HTML5/CSS3</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="skill-javascript" name="favoriteSkill" value="JavaScript">
+                            <label class="form-check-label" for="skill-javascript">JavaScript</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="skill-bootstrap" name="favoriteSkill" value="Bootstrap 5">
+                            <label class="form-check-label" for="skill-bootstrap">Bootstrap 5</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="col-12">
+                        <label class="form-label" for="goal">Mục tiêu tham gia</label>
+                        <textarea
+                            class="form-control"
+                            id="goal"
+                            name="goal"
+                            rows="3"
+                            placeholder="Chia sẻ mục tiêu học tập và rèn luyện của bạn khi tham gia CLB..."
+                            aria-describedby="goal-feedback"
+                            required
+                        ></textarea>
+                        <div class="invalid-feedback" id="goal-feedback">Vui lòng nhập mục tiêu tham gia CLB.</div>
+                    </div>
+
                     <div class="col-12">
                         <div class="form-check">
                             <input
@@ -116,27 +114,27 @@
                                 type="checkbox"
                                 id="commitment"
                                 name="commitment"
+                                value="yes"
                                 aria-describedby="commitment-feedback"
-                                checked
                                 required
                             >
-                            <label class="form-check-label" for="commitment">Tôi cam kết tự làm bài và quay video OBS</label>
-                            <div class="invalid-feedback" id="commitment-feedback">Vui lòng xác nhận cam kết.</div>
+                            <label class="form-check-label" for="commitment">Tôi cam kết tham gia đầy đủ và tuân thủ nội quy CLB</label>
+                            <div class="invalid-feedback" id="commitment-feedback">Vui lòng xác nhận cam kết trước khi đăng ký.</div>
                         </div>
                     </div>
 
-                    <div class="col-12 d-flex flex-wrap justify-content-end gap-2">
-                        <button class="btn btn-outline-secondary" type="reset">Nhập lại</button>
+                    <div class="col-12 text-end">
+                        <button class="btn btn-secondary me-2" type="reset">Nhập lại</button>
                         <button class="btn btn-success" type="submit">Đăng ký</button>
                     </div>
                 </form>
 
-                <div class="alert alert-success mt-3 mb-0" id="registration-success" role="status" tabindex="-1" hidden></div>
+                <div class="alert alert-success mt-3 mb-0" id="registration-success" role="status" aria-live="polite" tabindex="-1" hidden></div>
             </div>
         </section>
     </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
