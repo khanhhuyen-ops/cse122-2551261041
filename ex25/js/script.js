@@ -10,7 +10,7 @@ if (menu) {
         }
 
         if (menu.classList.contains("show") && typeof bootstrap !== "undefined") {
-            const collapseInstance = bootstrap.Collapse.getOrCreateInstance(menu);
+            const collapseInstance = bootstrap.Collapse.getOrCreateInstance(menu, { toggle: false });
             collapseInstance.hide();
         }
     });

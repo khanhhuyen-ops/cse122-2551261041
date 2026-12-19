@@ -53,3 +53,14 @@ body {
         height: 210px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .site-nav .nav-link,
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
