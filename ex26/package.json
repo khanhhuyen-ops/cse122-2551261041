@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex26-club-registration",
+  "version": "1.0.0",
+  "description": "Bài 26 - Biểu mẫu đăng ký tham gia CLB Lập trình Web (Bootstrap 5.3)",
+  "private": true,
+  "scripts": {
+    "serve": "npx serve ."
+  },
+  "author": "Vũ Khánh Huyền <vukhanhhuyen849@gmail.com>"
+}
