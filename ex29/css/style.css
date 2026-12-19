@@ -1,0 +1,22 @@
+.container {
+    max-width: 960px;
+}
+
+.table th,
+.table td {
+    white-space: nowrap;
+}
+
+.badge {
+    border-radius: 999px;
+}
+
+@media (max-width: 576px) {
+    .card-body {
+        padding: 1rem !important;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+}
