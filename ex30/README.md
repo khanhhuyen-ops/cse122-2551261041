@@ -26,13 +26,15 @@ Start-Process .\index.html
 
 Trang cần kết nối Internet để tải CSS và JS module của Bootstrap 6.0.0-alpha.2 từ jsDelivr.
 
+Các mục **Sinh viên**, **Bài tập** và **Báo cáo** trỏ đến khối tương ứng trong bảng điều khiển minh họa.
+
 ## Ảnh giao diện
 
 ![Bảng điều khiển quản trị Admin Dashboard bằng Bootstrap 6 trên máy tính](assets/ex30-desktop.png)
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com
