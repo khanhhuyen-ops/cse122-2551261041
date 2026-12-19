@@ -1,6 +1,6 @@
 # Bài 26 – Đăng ký tham gia CLB Lập trình Web
 
-Biểu mẫu đăng ký sử dụng **Bootstrap 5.3.3** (Card, hệ thống lưới 12 cột, Form controls và Validation) giúp kiểm tra các trường bắt buộc và hiển thị thông báo khi gửi hợp lệ. Giao diện hỗ trợ responsive trên nhiều kích thước màn hình và tự động thích ứng sáng/tối theo cài đặt hệ thống.
+Biểu mẫu đăng ký sử dụng **Bootstrap 5.3.3** (Card, hệ thống lưới 12 cột, Form controls và Validation) với đầy đủ các trường theo đặc tả: Họ và tên, Mã sinh viên, Email, Chọn lớp, nhóm radio **Kỹ năng yêu thích** (`HTML5/CSS3`, `JavaScript`, `Bootstrap 5`), textarea **Mục tiêu tham gia** và checkbox cam kết. Giao diện hỗ trợ responsive và tự động thích ứng sáng/tối theo cài đặt hệ thống.
 
 ## Cấu trúc thư mục
 
@@ -8,6 +8,7 @@ Biểu mẫu đăng ký sử dụng **Bootstrap 5.3.3** (Card, hệ thống lư�
 ex26/
 ├── README.md
 ├── index.html
+├── package.json
 ├── asset/
 │   ├── desktop-light.png
 │   └── mobile-dark.png
@@ -17,7 +18,7 @@ ex26/
     └── script.js
 ```
 
-`index.html` chứa cấu trúc biểu mẫu, `css/style.css` tinh chỉnh giao diện và responsive, `js/script.js` xử lý kiểm tra dữ liệu đầu vào. Thư mục `asset` chứa ảnh chụp giao diện.
+`index.html` chứa cấu trúc biểu mẫu, `css/style.css` tinh chỉnh giao diện và responsive, `js/script.js` xử lý kiểm tra từng trường bắt buộc (`.is-valid` / `.is-invalid` / `.was-validated`), còn `asset` chứa ảnh chụp giao diện.
 
 ## Cách chạy
 
@@ -27,15 +28,20 @@ Mở tệp [index.html](index.html) bằng trình duyệt. Trên Windows, mở P
 Start-Process .\index.html
 ```
 
+Hoặc chạy qua server tĩnh bằng npm:
+
+```powershell
+npm run serve
+```
+
 Trang cần kết nối Internet để tải CSS và JavaScript của Bootstrap 5.3.3 từ jsDelivr.
 
 ## Các lớp Bootstrap 5.3 trong bài
 
-- **Bố cục thẻ (Card):** `card mx-auto shadow-sm`, tiêu đề `card-header bg-success text-white fw-semibold text-center` và nội dung `card-body`.
-- **Lưới & Biểu mẫu:** `row g-3 needs-validation`, các ô nhập ngắn dùng `col-md-6` (2 cột trên màn hình `>= 768px`, 1 cột trên di động), các trường dài dùng `col-12`.
-- **Điều khiển nhập liệu:** `form-label`, `form-control`, `form-select`, `form-check` / `form-check-input` / `form-check-label` (cho radio và checkbox) và `invalid-feedback` kết hợp `was-validated`.
-- **Nút & Thông báo:** `btn btn-outline-secondary`, `btn btn-success` và thông báo kết quả `alert alert-success`.
-- **Tùy chỉnh CSS:** `css/style.css` bổ sung chế độ sáng/tối qua `@media (prefers-color-scheme: dark)` và tinh chỉnh khoảng cách trên màn hình nhỏ qua `@media (max-width: 575.98px)`.
+- **Bố cục thẻ (Card):** `card mx-auto shadow-sm`, tiêu đề `card-header bg-success text-white fw-bold fs-5 text-center` và nội dung `card-body`.
+- **Lưới & Biểu mẫu:** `row g-3 needs-validation`, hàng 1–2 dùng `col-md-6` (2 cột từ `768px`, xếp chồng 1 cột trên di động), các trường dài dùng `col-12`.
+- **Điều khiển nhập liệu:** `form-label`, `form-control`, `form-select`, `form-check form-check-inline` (nhóm radio Kỹ năng yêu thích), `textarea` (`rows="3"`), `form-check` (checkbox cam kết) và `invalid-feedback`.
+- **Nút & Thông báo:** `.col-12.text-end` với `btn btn-secondary` (**Nhập lại**), `btn btn-success` (**Đăng ký**) và thông báo kết quả `alert alert-success`.
 
 ## Ảnh giao diện
 
