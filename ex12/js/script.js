@@ -44,7 +44,10 @@ const renderGreeting = (now) => {
     if (!greetingOutput) {
         return;
     }
-    greetingOutput.textContent = getGreetingByHour(now.getHours());
+    const greeting = getGreetingByHour(now.getHours());
+    if (greetingOutput.textContent !== greeting) {
+        greetingOutput.textContent = greeting;
+    }
 };
 
 const syncFormInputs = (date) => {
@@ -127,6 +130,7 @@ const initCalendar = () => {
     renderCalendar(today);
     renderGreeting(today);
     syncFormInputs(today);
+    setInterval(() => renderGreeting(new Date()), 60_000);
 
     if (calendarForm) {
         calendarForm.addEventListener("submit", handleFormSubmit);
