@@ -87,3 +87,48 @@ body {
 .photo-card:hover .photo-overlay {
     padding-bottom: 16px;
 }
+
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .gallery-header h1 {
+        font-size: 22px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .photo-card img {
+        height: 200px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #0f172a;
+        --text-primary: #f1f5f9;
+        --text-muted: #94a3b8;
+        --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .photo-card img,
+    .photo-overlay {
+        transition: none;
+    }
+
+    .photo-card:hover img {
+        transform: none;
+    }
+}
