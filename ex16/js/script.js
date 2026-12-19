@@ -83,12 +83,7 @@ function renderTasks() {
     updateCounter();
 }
 
-function addTask(rawText) {
-    const text = rawText.trim();
-    if (!text) {
-        return;
-    }
-
+function addTask(text) {
     tasks.push({
         id: nextTaskId,
         text,
@@ -99,11 +94,15 @@ function addTask(rawText) {
     renderTasks();
 }
 
-function toggleTask(taskId) {
-    tasks = tasks.map((task) =>
-        task.id === taskId ? { ...task, done: !task.done } : task
-    );
-    renderTasks();
+function toggleTask(taskId, listItem, button) {
+    const task = tasks.find((entry) => entry.id === taskId);
+    if (!task) {
+        return;
+    }
+    task.done = !task.done;
+    listItem.classList.toggle("done", task.done);
+    button.setAttribute("aria-pressed", String(task.done));
+    updateCounter();
 }
 
 function deleteTask(taskId) {
@@ -112,9 +111,16 @@ function deleteTask(taskId) {
 }
 
 if (todoForm && taskInput) {
+    taskInput.addEventListener("input", () => taskInput.setCustomValidity(""));
     todoForm.addEventListener("submit", (event) => {
         event.preventDefault();
-        addTask(taskInput.value);
+        const text = taskInput.value.trim();
+        if (!text) {
+            taskInput.setCustomValidity("Vui lòng nhập tên công việc.");
+            taskInput.reportValidity();
+            return;
+        }
+        addTask(text);
         taskInput.value = "";
         taskInput.focus();
     });
@@ -136,9 +142,13 @@ if (todoList) {
         const { action } = actionButton.dataset;
 
         if (action === "toggle") {
-            toggleTask(taskId);
+            toggleTask(taskId, listItem, actionButton);
         } else if (action === "delete") {
+            const nextItem = listItem.nextElementSibling || listItem.previousElementSibling;
+            const nextId = nextItem?.dataset.id;
             deleteTask(taskId);
+            const nextButton = nextId && todoList.querySelector(`[data-id="${nextId}"] .btn-delete`);
+            (nextButton || taskInput)?.focus();
         }
     });
 }
