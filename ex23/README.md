@@ -21,7 +21,7 @@ ex23/
     └── 6-phong-nha.jpg
 ```
 
-`index.html` định nghĩa tiêu đề và 6 thẻ `<figure class="photo-card">` kèm `<figcaption class="photo-overlay">` với đầy đủ `width`, `height`, `alt`, `loading="lazy"` và `decoding="async"`; `css/style.css` thiết lập lưới 3 cột, hiệu ứng Hover Zoom `scale(1.12)`, lớp phủ gradient, bố cục đáp ứng 2 cột/1 cột, dark mode đồng bộ và `@media (prefers-reduced-motion: reduce)`.
+`index.html` định nghĩa tiêu đề và 6 thẻ `<figure class="o-anh">` kèm `<figcaption class="lop-phu">` với đầy đủ `width`, `height`, `alt`, `loading="lazy"` và `decoding="async"`; `css/style.css` thiết lập lưới 3 cột, hiệu ứng Hover Zoom `scale(1.12)`, lớp phủ gradient, bố cục đáp ứng 2 cột/1 cột, dark mode đồng bộ và `@media (prefers-reduced-motion: reduce)`.
 
 ## Cách chạy
 
@@ -39,7 +39,7 @@ Rê chuột lên từng ô ảnh để quan sát hiệu ứng phóng to mượt 
 
 ## Tác giả & Liên hệ
 
-- **Sinh viên thực hiện:** Vũ Khánh Huyền (`khanhhuyen-ops`)
+- **Sinh viên thực hiện:** Vũ Thị Khánh Huyền
 - **Mã sinh viên:** `2551261041`
 - **Học phần:** CSE122 – Công nghệ Web
 - **Email:** vukhanhhuyen849@gmail.com
